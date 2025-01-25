@@ -1,5 +1,3 @@
-# Sprint 4
-
 ### Micro-Sprint 4.1
 Content for Micro-Sprint 4.1
 
