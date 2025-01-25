@@ -1,5 +1,3 @@
-# Sprint 1
-
 ### Micro-Sprint 1.2
 Content for Micro-Sprint 1.2
 
