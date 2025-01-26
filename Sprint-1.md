@@ -40,6 +40,33 @@ Insights:
 * Incentivizing Behavior: Features like gamification, rewards, or public recognition for recycling efforts could increase engagement.
 * Community Building: Adding a social aspect, like sharing upcycling tips or seeing others' recycling achievements, could make sustainability feel collaborative and rewarding.
 
+*Name: Santiago Alejandro Jaimes Puerto*  
+
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|-----------|-----------|-----------|
+| 1 | A student is trying to separate their waste into the university’s collection bins but is unsure which bin certain materials should go into.                                                                                                                                                        | They feel **confused** and sometimes **guilty** for not being sure if they are recycling correctly; often they end up putting some items in the wrong bin or in the general trash because they’re in a hurry.                                                                   | There is a **lack of clear labeling** on the bins and no effective awareness campaign. Also, the student does not receive any immediate feedback or incentives to confirm they’re doing it correctly.                                                                                     | An **undergraduate student** who cares about the environment but is not fully familiar with the university’s recycling protocols.                                                                                                                                                                    |
+| 2  | A student is trying to meet people from other faculties by joining online groups or forums provided by the university.                                                                                                                                                                             | They become **frustrated** because there is no unified platform for coordinating in-person meetups or leisure events. They also notice that institutional emails are cluttered with irrelevant information and don’t help them connect with students from other areas.          | They want to **expand their social circle** and participate in extracurricular activities with people outside their own major. They are interested in exploring affinity groups (music, sports, languages) but do not know where to find them in a centralized manner.                                 | A **second-semester student** who wants to socialize with peers from different faculties. They have free time between classes and would like to join cultural, sports, or academic activities in a collaborative way.                                                                                   |
+| 3        | A Bogotá resident is trying to responsibly discard used batteries and old electronic devices.                                                                                                                                                                                                       | They search online, but the information is scattered or outdated. Eventually, they become **discouraged** and store the items at home, fearing they might end up discarding them in regular trash if they can’t find a proper location.                                          | There is no **official app** or reliable map specifying which collection sites accept these items, what their hours are, and how to dispose of them. The resident has limited time and does not want to risk traveling to a place that might be closed or not accept those materials.       | A **working professional** who also studies, environmentally conscious but **time-constrained**, with limited knowledge of the city’s recycling infrastructure.                                                                                                                                  |
+| 4                                                        | A professor witnesses an incident on campus (someone fainting) and wants to immediately contact the student brigade for first aid.                                                                                                                                                                 | They feel **anxious** and **stressed** because they can’t quickly find the brigade’s contact information on their phone. They might try looking it up on the official website or asking others, wasting valuable time in an emergency.                                           | They need a **fast, efficient communication channel** (ideally from their phone) to report the situation and have the brigade respond promptly. The official procedure involves using landlines or contacting security, which isn’t always practical or immediate.     | A **faculty professor** who does not know all the emergency protocols and, in a critical situation, needs immediate solutions.                                                                                                                                    |
+
+Main Insights
+
+1. **Lack of clear, accessible information**  
+   - For recycling (both on campus and in the city), users need **guides or apps** to show what, how, and where to dispose of materials.  
+   - Regarding the student brigade, a **fast** (e.g., app-based) method is needed to find contacts or send emergency alerts.
+
+2. **Need for a centralized platform**  
+   - With “Encuentros APP,” students want a single place to organize activities and socialize with peers from other disciplines.  
+   - In “Recycling points in Bogotá,” an **integrated map** is necessary, showing schedules and accepted waste types.
+
+3. **Demotivation due to complicated or non-visible processes**  
+   - If recycling or contacting emergency services requires multiple steps or scattered information, people **give up** or delay taking action (e.g., storing waste at home or not knowing whom to call).
+
+4. **Leveraging technology**  
+   - All solutions point to **apps** (or web platforms) that unify information, provide geolocation, or allow real-time interaction.  
+   - Adoption is higher if the technology is **simple and visible**, helping users participate and follow instructions more easily.
+
+
 ---
 
 ### Micro-Sprint 1.3
