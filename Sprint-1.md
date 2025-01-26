@@ -1,11 +1,12 @@
 ### Micro-Sprint 1.2
-Content for Micro-Sprint 1.2
 
 #### O1
 
 ##### Selected Problems
 - Recyclable and reusable materials at the university
 - Encuentros APP
+- Recycling points in Bogotá
+- Student Brigade
 
 ##### Interviews and Insights
 
