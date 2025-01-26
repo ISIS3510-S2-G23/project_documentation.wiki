@@ -3,7 +3,7 @@ Content for Micro-Sprint 1.2
 
 #### O1
 
-##### Selected Problems:
+##### Selected Problems
 - Recyclable and reusable materials at the university
 - Encuentros APP
 
