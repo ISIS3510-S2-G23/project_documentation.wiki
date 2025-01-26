@@ -67,6 +67,16 @@ Main Insights
    - Adoption is higher if the technology is **simple and visible**, helping users participate and follow instructions more easily.
 
 
+
+*Paulina Arrazola Vernaza*
+
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|-----------|-----------|-----------|
+| 1 | A person has a vague idea of ​​some examples of eco-conscious products | The student had no education on environmental issues| Environmental education is not a priority in Colombia| An engineering student at the Universidad de los Andes |
+|_ 2 | They don’t clean or sort the materials as required, leading to rejection during recycling. | They either discard materials incorrectly or abandon recycling altogether. | Instructions for proper recycling are unclear or unavailable, leaving people confused about best practices. | Bogotá residents who want to recycle but lack knowledge of proper preparation methods. |_
+_| 3 | The distance or effort required to locate and visit recycling points deters people from participating. | They search briefly online or ask others, but often give up if the location isn’t convenient. | Recycling isn’t user-friendly when points aren’t easily accessible or information isn’t centralized. | Bogotá residents who would recycle more if they had convenient access to information and nearby locations. |_
+_| 4 | People aren’t motivated to recycle consistently due to the lack of community engagement or rewards. | They recycle irregularly or don’t prioritize it as part of their routines. | Recycling is seen as a chore rather than a meaningful activity, and people don’t see immediate benefits from their efforts. | Sustainability-conscious individuals who want to feel part of a community or see tangible rewards for their actions._ |
+
 ---
 
 ### Micro-Sprint 1.3
