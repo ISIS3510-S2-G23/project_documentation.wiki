@@ -75,7 +75,12 @@ Main Insights
 | 1 | A person has a vague idea of ​​some examples of eco-conscious products | The student had no education on environmental issues| Environmental education is not a priority in Colombia| An engineering student at the Universidad de los Andes |
 | 2 | Many people do not use eco-conscious transportation alternatives | There is not much availability or awareness of sustainable means of transportation in Colombia | Traditional infrastructure is not good so there has been no investment in alternative infrastructure| An engineering student and most of his friendsAn engineering student at the University of the Andes |
 | 3 | The number of vegans in Colombia is low | While in other countries there is a tendency to opt for vegan options, in Colombia this does not happen| Vegan options are significantly more expensive than traditional products | Bogotá citizen with a limited shopping budget |
-| 4 | People aren’t motivated to recycle consistently due to the lack of community engagement or rewards. | They recycle irregularly or don’t prioritize it as part of their routines. | Recycling is seen as a chore rather than a meaningful activity, and people don’t see immediate benefits from their efforts. | Sustainability-conscious individuals who want to feel part of a community or see tangible rewards for their actions._ |
+
+Insights
+
+1. As a developing country, Colombia has a unique social situation regarding environmental issues
+2. Colombians do not have enough information to make positive decisions regarding the environment
+3. Colombians are interested in useful and convenient tips on environmental conservation
 
 ---
 
