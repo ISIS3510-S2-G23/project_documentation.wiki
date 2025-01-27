@@ -82,6 +82,40 @@ Insights
 2. Colombians do not have enough information to make positive decisions regarding the environment
 3. Colombians are interested in useful and convenient tips on environmental conservation
 
+
+*Natalia Ortega Ramírez*
+
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|-----------|-----------|-----------|
+| 1 | Recyclable and reusable materials on campus are often improperly disposed of or ignored.                                                                                                                                                        | Students and faculty either throw these items in general waste bins or don’t take the time to recycle them.                                                                   | Recycling bins are not well-placed or clearly labeled, and there is limited education or engagement about proper disposal.                                                                                     | Undergraduate student who care about sustainability but are unsure of proper recycling protocols.                                                                                                                                                                    |
+| 2  | Students find it difficult to connect with peers from other faculties to form professional networks.                                                                                                                                                                             | They feel isolated or unable to meet people for collaboration or networking, often giving up or relying on inefficient methods like random social media searches.          | There is no specific feature within the app for fostering professional relationships or creating university-wide events for networking.                                 | Student looking for an intership at the university who want to connect with others for collaboration, mentorship, or career opportunities                                                                                   |
+| 3        | Bogotá residents have difficulty finding convenient and reliable recycling points.                                                                                                                                                                                                       | People either dispose of recyclable items improperly or store them at home, unsure of where to take them.                                          | There is no centralized or official resource providing clear and updated information about recycling points and the materials they accept.       | Bogotá residents but who is not from Bogotá (just for studies), who have limited time to search for recycling solutions.                                                                                                                                  |
+| 4                                                        | Environmental knowledge is fragmented, and many tips are not realistic for people with limited time or resources or is not practical or easy to do.                                                                                                                                                                 | Individuals either follow generic advice that doesn’t suit their needs or give up on adopting sustainable habits.                                           | Online tips are not community-centered or sensitive to local challenges, making them feel impractical or irrelevant.     | Individuals who has their own apartment but need actionable advice that aligns with their needs.                                                                                                                                    |
+
+
+Main Insights:
+1. **Barriers to Effective Recycling on Campus**
+
+- Students and faculty often lack the necessary knowledge or guidance on proper recycling practices, which results in missed opportunities to divert waste from landfills.
+- Without visible prompts or reminders, many people default to convenience, discarding recyclable materials in general waste bins.
+- Recycling stations may be insufficient in number, poorly placed, or not clearly labeled, discouraging consistent usage.
+
+2. **Challenges in Fostering Interdisciplinary Connections**
+
+- Students from different faculties rarely interact outside of their academic bubbles, making collaboration opportunities scarce.
+- Many students are unaware of potential mentors, collaborators, or extracurricular opportunities due to a lack of communication channels.
+
+3. **Recycling Accessibility in Bogotá**
+
+- Even environmentally conscious individuals may give up on recycling if solutions are too far away, difficult to access, or poorly communicated.
+- Students or professionals new to Bogotá may face additional challenges navigating the city’s recycling infrastructure.
+
+4. **Localizing Sustainability Knowledge**
+
+- Many sustainability tips shared online are generic or unrealistic, especially for individuals with tight schedules or limited resources.
+- Advice that doesn’t consider specific local challenges, such as infrastructure limitations or cultural habits, tends to be ignored.
+- People are more likely to adopt sustainable practices when solutions are actionable, simple, and visibly impactful.
+
 ---
 
 ### Micro-Sprint 1.3
