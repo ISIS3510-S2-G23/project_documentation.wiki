@@ -6,7 +6,7 @@
 - Recyclable and reusable materials at the university
 - Encuentros APP
 - Recycling points in Bogotá
-- Student Brigade
+- Environmental community
 
 ##### Interviews and Insights
 
