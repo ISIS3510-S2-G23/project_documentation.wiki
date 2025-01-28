@@ -128,7 +128,7 @@ Main Insights:
 
 ##### Journey Maps
 
-// TODO
+* [CJM 1](https://www.canva.com/design/DAGdUoC60z8/M5qwN5q14zjdG1D_Yyyplg/edit?utm_content=DAGdUoC60z8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ##### Brainstorming process
 
