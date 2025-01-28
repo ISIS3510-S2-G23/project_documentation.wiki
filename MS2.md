@@ -1,6 +1,4 @@
-### Micro-Sprint 1.2
-
-#### O1
+## Micro-Sprint 1.2
 
 ##### Selected Problems
 - Recyclable and reusable materials at the university
