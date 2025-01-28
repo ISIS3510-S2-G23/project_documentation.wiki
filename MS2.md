@@ -9,7 +9,8 @@
 ##### Interviews
 
 [Folder with summaries](https://uniandes-my.sharepoint.com/:f:/g/personal/j_mercado_uniandes_edu_co/Eipt6mWENJhHqJVNraGutGEBj_uaaXS7K-7UtZKNLSgv9A?e=gQRDyS)
-[Folder with the interviews](https://uniandes-my.sharepoint.com/:f:/g/personal/j_mercado_uniandes_edu_co/EoxgP0BoYNFNr_0mI7-4J-0B3A1GHOJkzKhpXE5yHE8SKA?e=jfBfWp)
+[Folder with the complete audio interviews](https://uniandes-my.sharepoint.com/:f:/g/personal/j_mercado_uniandes_edu_co/EvYH57HcqkZAthNcNF812EsBmNTxfCsILxhVbjEyJ61dAA?e=pYKduk)
+[Folder with transcripts](https://uniandes-my.sharepoint.com/:f:/g/personal/j_mercado_uniandes_edu_co/EmBGc3iA1kBKk1KCAZshwXUB2JUoH9ak_CT7-L2vWRSBXQ?e=hGpWIV)
 
 ##### Insights
 
