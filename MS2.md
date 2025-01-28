@@ -8,6 +8,7 @@
 
 ##### Interviews
 
+[Folder with summaries](https://uniandes-my.sharepoint.com/:f:/g/personal/j_mercado_uniandes_edu_co/Eipt6mWENJhHqJVNraGutGEBj_uaaXS7K-7UtZKNLSgv9A?e=gQRDyS)
 [Folder with the interviews](https://uniandes-my.sharepoint.com/:f:/g/personal/j_mercado_uniandes_edu_co/EoxgP0BoYNFNr_0mI7-4J-0B3A1GHOJkzKhpXE5yHE8SKA?e=jfBfWp)
 
 ##### Insights
