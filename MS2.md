@@ -128,7 +128,9 @@ Main Insights:
 
 ##### Journey Maps
 
-* [CJM 1](https://www.canva.com/design/DAGdUoC60z8/M5qwN5q14zjdG1D_Yyyplg/edit?utm_content=DAGdUoC60z8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+* [CJM](https://www.canva.com/design/DAGdUoC60z8/YGSaqRgRZDGjE7J4KM2PNA/view?utm_content=DAGdUoC60z8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hee584923fc)
+
+> * CJM 1 and 2 are in the same file
 
 ##### Brainstorming process
 
