@@ -8,7 +8,7 @@
 
 ##### Interviews structure
 
-[Folder with structures](https://uniandes-my.sharepoint.com/:f:/g/personal/j_mercado_uniandes_edu_co/ErQcZNaqrulLrpISPwWauSsBJ0W7W728LqoTqt-UGqLvgw?e=N3t8Pp)
+* [Folder with structures](https://uniandes-my.sharepoint.com/:f:/g/personal/j_mercado_uniandes_edu_co/ErQcZNaqrulLrpISPwWauSsBJ0W7W728LqoTqt-UGqLvgw?e=N3t8Pp)
 
 ##### Interviews
 
