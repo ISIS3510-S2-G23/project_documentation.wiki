@@ -125,3 +125,15 @@ Main Insights:
 - People are more likely to adopt sustainable practices when solutions are actionable, simple, and visibly impactful.
 
 ---
+
+##### Journey Maps
+
+// TODO
+
+##### Brainstorming process
+
+// TODO
+
+##### Prototype
+
+// TODO
