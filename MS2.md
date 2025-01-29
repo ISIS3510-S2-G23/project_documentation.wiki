@@ -10,6 +10,9 @@
 
 * [Folder with structures](https://uniandes-my.sharepoint.com/:f:/g/personal/j_mercado_uniandes_edu_co/ErQcZNaqrulLrpISPwWauSsBJ0W7W728LqoTqt-UGqLvgw?e=N3t8Pp)
 
+- [Juan Sebastian Pardo - ENCUENTROS APP](https://github.com/user-attachments/files/18580895/Interview.Structure.docx)
+
+
 ##### Interviews
 
 * [Folder with summaries](https://uniandes-my.sharepoint.com/:f:/g/personal/j_mercado_uniandes_edu_co/Eipt6mWENJhHqJVNraGutGEBj_uaaXS7K-7UtZKNLSgv9A?e=gQRDyS)
@@ -22,15 +25,16 @@
 
 | Situation | What? | How? | Why? | Who? |
 | -------- | ------- | ------- | ------- | ------- |
-| 1 | At the beginning of the semester on weekdays the student doesn't have many friends to spend his free times between classes, so he tends to be on his own or wander around | They felt bored and somewhat lonely because there is so much to do, but not too many people to do it with | Despite being friends with other international students, due to the varied scheduling of different degrees, it's difficult to always match with other people between classes | Portuguese student to did a exchange semester in 2024-1 |
-| 2 | At the beginning of the semester on weekdays te student does not have any problem finding people to hang out or explore the city with | They were confortable with the situation and happy to get to know the city and country | Exchange students have little to no difficulty organizing plans on weekends because they have no classes | Portuguese student to did a exchange semester in 2024-1 |
-| 3 |  A few months into the semester on weekdays the student is able to consistently find people to spend his time with during his free time between classes | They are happy with the situation because he can text or call someone to hang out with whenever he wants | As the semester passed he made more friends organically, specially of people who study the same degree as him, so they tend to have similar schedules | Portuguese student to did a exchange semester in 2024-1|
+| 1 | During his first semester, the student didn't have many friends to spend his free time between classes, so he tended to be on his own or wander around | He felt bored and somewhat lonely because there is so much to do, but not too many people to do it with | Not many of his high school friends enrolled at Uniandes, and those who did had very different schedules | Industrial Engineering Graduate |
+| 2 | After the first semester, the student's friend group naturally expanded so he consistently was able to find who to hang out with. His friend group consisted mostly on other IIND students | He was confortable with the situation, which has a net positive for his academic experience | Students normally interact during classes, and that helps then bond with one another. Also, making friends through shared acquaintances is a quick way of meeting people | Industrial Engineering Graduate |
+| 3 |  A few times during his studies, there where times in which he met exchange students who had few friends | They were happy getting to know people from different cultures and showing them the things they like of the university and Bogota | Exchange students often don't know anyone when they arrive at the university, but they normally are eager to make new friends | Industrial Engineering Graduate|
+| 4 |  University efforts and events often fall short when trying to help people make new friends | He was not interested in participating in the event, and eventually didn't feel as he had any need of participating | At the beginning of his studies he was a bit shy in participating in such events, due to the nervousness of starting college. And by the time he was longer that shy, he was not interested in participating | Industrial Engineering Graduate|
 
 Insights:
-1. International exchange students do experience a problem of not knowing enough people to hang out with during their free time. 
-2. The problem has a bigger impact on weekends than on weekdays. 
-3. As the semester goes on exchange students tend experiences less the problem due to the natural acquisition of friends throughout the semester. 
-4. The app has the possibility of being viable because despite exchange students experiencing the problem less as the semester goes on, the next semester there will be new incoming students who will face similar situations.  
+1. Just as expected, there are students who do experience the problem of not knowing enough people, specially from different majors. This is more visible in students who enroll in the university with few friends from high school. 
+2. The problem is experienced mostly during the first semester, because students don't know people from their major, let alone other degrees. 
+3. There is an opportunity to help international students meet more local students, because they initially have little to no friends and are eager to expand their social network. 
+4. Some of the regular activities and efforts done by the university are not very impactful, and that leaves space for improvements when it comes to helping students establish relationships through innovative solutions
 
 *Juan Camilo Mercado*
 
