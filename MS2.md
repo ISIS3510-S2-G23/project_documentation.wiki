@@ -10,9 +10,6 @@
 
 * [Folder with structures](https://uniandes-my.sharepoint.com/:f:/g/personal/j_mercado_uniandes_edu_co/ErQcZNaqrulLrpISPwWauSsBJ0W7W728LqoTqt-UGqLvgw?e=N3t8Pp)
 
-- [Juan Sebastian Pardo - ENCUENTROS APP](https://github.com/user-attachments/files/18580895/Interview.Structure.docx)
-
-
 ##### Interviews
 
 * [Folder with summaries](https://uniandes-my.sharepoint.com/:f:/g/personal/j_mercado_uniandes_edu_co/Eipt6mWENJhHqJVNraGutGEBj_uaaXS7K-7UtZKNLSgv9A?e=gQRDyS)
