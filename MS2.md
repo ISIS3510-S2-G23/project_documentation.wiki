@@ -81,9 +81,9 @@ Main Insights
 
 | **Situation** | **What?** | **How?** | **Why?** | **Who?** |
 |---------------|-----------|-----------|-----------|-----------|
-| 1 | A person has a vague idea of ​​some examples of eco-conscious products | The student had no education on environmental issues| Environmental education is not a priority in Colombia| An engineering student at the Universidad de los Andes |
-| 2 | Many people do not use eco-conscious transportation alternatives | There is not much availability or awareness of sustainable means of transportation in Colombia | Traditional infrastructure is not good so there has been no investment in alternative infrastructure| An engineering student and most of his friendsAn engineering student at the University of the Andes |
-| 3 | The number of vegans in Colombia is low | While in other countries there is a tendency to opt for vegan options, in Colombia this does not happen| Vegan options are significantly more expensive than traditional products | Bogotá citizen with a limited shopping budget |
+| 1 | A person stands in front of the frozen food aisle in a supermarket to do their weekly shopping | Filling a basket with mostly products that contain some ingredient of animal origin| It is convenient since it is usually cheaper and tastier| A college student on a budget|
+| 2 | A person must travel to work or university every day | Through traditional means of transport such as cars or gasoline buses | The city is very unsafe to comfortably use a bicycle and there are no vehicles with alternative energy at reasonable prices| An engineering student at the University of the Andes |
+| 3 |  | |  | |
 
 Insights
 
