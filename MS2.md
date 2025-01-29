@@ -84,7 +84,7 @@ Main Insights
 | 1 | A person stands in front of the frozen food aisle in a supermarket to do their weekly shopping | Filling a basket with mostly products that contain some ingredient of animal origin| It is convenient since it is usually cheaper and tastier| A college student on a budget|
 | 2 | A person must travel to work or university every day | Through traditional means of transport such as cars or gasoline buses | The city is very unsafe to comfortably use a bicycle and there are no vehicles with alternative energy at reasonable prices| An engineering student at the University of the Andes |
 | 3 |Many people pass by a bin and do not recycle properly | They do not read the recycling instructions and usually use the wrong bin  | At home they think it is appropriate but when they are in other places they do not understand the different signs and instructions|Young adults with some environmental awareness|
-| 4 |  | |  | |
+| 4 | A person has the option to buy eco-conscious drinking items |Going to the local market or any grocery store but they won't do it |  Because you have to remember to carry reusable cups and straws melt in your mouth| Young adults in their 20s|
 
 Insights
 
