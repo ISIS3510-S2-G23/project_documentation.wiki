@@ -128,4 +128,4 @@ Considering all these factors, we decided to focus on the ideas of "Having a soc
 
 ##### Prototype
 
-// TODO
+[video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_mercado_uniandes_edu_co/EbrvVl5sf3dOl7D5dTkQgb0BWsAWSWHJtmXWKCAvf30PTQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pvmL5J)
