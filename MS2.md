@@ -98,27 +98,13 @@ Insights
 
 
 Main Insights:
-1. **Barriers to Effective Recycling on Campus**
+1. The absence of sufficient and well-placed recycling bins discourages students and faculty from properly disposing of recyclable materials. Without visible and accessible options, individuals may opt for the most convenient alternative—throwing everything into general waste.
 
-- Students and faculty often lack the necessary knowledge or guidance on proper recycling practices, which results in missed opportunities to divert waste from landfills.
-- Without visible prompts or reminders, many people default to convenience, discarding recyclable materials in general waste bins.
-- Recycling stations may be insufficient in number, poorly placed, or not clearly labeled, discouraging consistent usage.
+2. Many students and faculty lack the necessary knowledge to differentiate between recyclable and non-recyclable materials. Without clear information campaigns or signage, even those willing to recycle may struggle to do so correctly, leading to contamination of recyclable waste.
 
-2. **Challenges in Fostering Interdisciplinary Connections**
+3. Reusable materials, such as books, furniture, and electronics, often end up discarded simply because there is no structured system for exchanging or donating them. A dedicated platform or initiative could significantly reduce waste by facilitating material reuse among students and faculty.
 
-- Students from different faculties rarely interact outside of their academic bubbles, making collaboration opportunities scarce.
-- Many students are unaware of potential mentors, collaborators, or extracurricular opportunities due to a lack of communication channels.
-
-3. **Recycling Accessibility in Bogotá**
-
-- Even environmentally conscious individuals may give up on recycling if solutions are too far away, difficult to access, or poorly communicated.
-- Students or professionals new to Bogotá may face additional challenges navigating the city’s recycling infrastructure.
-
-4. **Localizing Sustainability Knowledge**
-
-- Many sustainability tips shared online are generic or unrealistic, especially for individuals with tight schedules or limited resources.
-- Advice that doesn’t consider specific local challenges, such as infrastructure limitations or cultural habits, tends to be ignored.
-- People are more likely to adopt sustainable practices when solutions are actionable, simple, and visibly impactful.
+4. Recycling and reuse efforts remain low because there is no tangible motivation for students and faculty to participate. Implementing a rewards or recognition system could boost engagement by making sustainability efforts more rewarding and visible within the university community.
 
 ---
 
@@ -131,6 +117,14 @@ Main Insights:
 ##### Brainstorming process
 
 * [Brainstorming](https://app.mural.co/t/moviles6857/m/moviles6857/1738329105563/14124ef0c9ac7559781b3009c029ae8e4ea9dcda?sender=ubc8895a850dc35a690c31781)
+
+The first step was divergence, where we started generating ideas based on the insights gathered from the interviews and our personal experiences. At this stage, we welcomed all ideas without any filters, every suggestion was valid and encouraged.
+
+After listing all our ideas, we conducted a voting process by adding likes to the post-its that resonated with us the most. We then categorized the ideas into four labels: "Team's Favorite," "People's Favorite," "Rational," and "Long Shot."
+
+Once we had a clear overview, we moved on to convergence, where we refined our selection based on the categorization and deliberated as a team. We prioritized the "Rational," "People’s Favorite," and "Team’s Favorite" ideas in that order. Meanwhile, we discarded the "Long Shot" ideas since they would require significant resources and time to develop, posing a high risk if users did not fully align with them.
+
+Considering all these factors, we decided to focus on the ideas of "Having a social network environment" and "Being able to prioritize opinions."
 
 ##### Prototype
 
