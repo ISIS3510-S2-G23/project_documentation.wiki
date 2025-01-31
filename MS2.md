@@ -130,7 +130,7 @@ Main Insights:
 
 ##### Brainstorming process
 
-// TODO
+* [Brainstorming](https://app.mural.co/t/moviles6857/m/moviles6857/1738329105563/14124ef0c9ac7559781b3009c029ae8e4ea9dcda?sender=ubc8895a850dc35a690c31781)
 
 ##### Prototype
 
