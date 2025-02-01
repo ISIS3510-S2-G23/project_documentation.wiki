@@ -118,7 +118,7 @@ Main Insights:
 
 * [Brainstorming](https://app.mural.co/t/moviles6857/m/moviles6857/1738329105563/14124ef0c9ac7559781b3009c029ae8e4ea9dcda?sender=ubc8895a850dc35a690c31781)
 
-The first step was divergence, where we started generating ideas based on the insights gathered from the interviews and our personal experiences. At this stage, we welcomed all ideas without any filters, every suggestion was valid and encouraged.
+The first step was divergence, where we started generating ideas based on the insights gathered from the interviews and our personal experiences and focusing mainly on the journey map that we did about 2 different problems. At this stage, we welcomed all ideas without any filters, every suggestion was valid and encouraged, most of them were thought after the insights that we collect from the interview, the What?How?Why?Who? methology and the feelengs captured from the journey map.
 
 After listing all our ideas, we conducted a voting process by adding likes to the post-its that resonated with us the most. We then categorized the ideas into four labels: "Team's Favorite," "People's Favorite," "Rational," and "Long Shot."
 
