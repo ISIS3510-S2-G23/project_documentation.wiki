@@ -1,4 +1,4 @@
-## Micro-Sprint 1.2
+## Micro-Sprint 1.3
 
 #### Brainstorming process
 
