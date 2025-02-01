@@ -5,7 +5,7 @@
 [Sprint 1](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/Sprint-1)
 
 > * [MS2](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS2)
-> * [MS3](####)
+> * [MS3](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS3)
 > * [MS3](####)
 
 
