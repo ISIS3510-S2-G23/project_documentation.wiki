@@ -2,8 +2,9 @@
 
 #### Brainstorming process
 
-// TODO
-<!--- You must deliver  a thorough  explanation  and  evidence  of  your brainstorming process.You must describe your process and list the ideas derived from  it. Include evidence(e.g., screenshots) of  this  task  and  apply  the  concepts taught in class. --->
+For this process, we revisited the ideas that we originally had for the app's features and thought of ways to complement them. With this in mind, we shared the group members' understanding of technologies that make use of data collection to provide recommendations. Although we understood that there are other types of smart features, we focused on those that make use of the aforementioned data collection. Ideas were shared that focused on improving the user experience, both in terms of enjoyment and the useful information that the user can take away from the app. This process yielded ideas for engaging the community, personalizing the user experience, and increasing the value of the app.
+
+https://app.mural.co/t/moviles6857/m/moviles6857/1738590933274/6970a28a123390996a9e816c57dec10701ffb924?sender=ubc8895a850dc35a690c31781
 
 #### Idea decision process 
 
