@@ -25,11 +25,11 @@ For this process, we revisited the ideas that we originally had for the app's fe
 
 * Persona 1 (C2 paper workshop)
 
-[Persona 1.pdf](https://github.com/user-attachments/files/18673331/Persona.1.pdf)
+> [Persona 1.pdf](https://github.com/user-attachments/files/18673331/Persona.1.pdf)
 
 * Persona 2
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/4b7c75f2-6d5a-478a-a2fd-b96f2ecb6a5d" />
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/4b7c75f2-6d5a-478a-a2fd-b96f2ecb6a5d" />
 
 
 #### Description of the solution for the problem
