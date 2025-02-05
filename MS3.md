@@ -4,14 +4,28 @@
 
 For this process, we revisited the ideas that we originally had for the app's features and thought of ways to complement them. With this in mind, we shared the group members' understanding of technologies that make use of data collection to provide recommendations. Although we understood that there are other types of smart features, we focused on those that make use of the aforementioned data collection. Ideas were shared that focused on improving the user experience, both in terms of enjoyment and the useful information that the user can take away from the app. This process yielded ideas for engaging the community, personalizing the user experience, and increasing the value of the app.
 
+> Divergent thinking
+
+
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/c2edd100-72e8-4d9a-b992-af8956f4b8a9" />
+
+
+> Convergent thinking
+
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/c268f482-bbc0-4663-86e6-0815b7e573a2" />
+
+
+> Link of the complete mural with both diagrams
+
 
 [Link](https://app.mural.co/t/moviles6857/m/moviles6857/1738590933274/6970a28a123390996a9e816c57dec10701ffb924?sender=ubc8895a850dc35a690c31781)
 
 #### Idea decision process 
 
-// TODO
-<!--- You must explain the  decision  process based  on  what  you  have learned to select one idea  (i.e.,  converge  and  divergence strategies).Include the process that you used to choose the idea for the semester.It must be clear that you used one of the techniques taught in class. --->
+To select the final idea for the semester, we used a combination of divergent and convergent thinking strategies. First, we conducted a brainstorming session where each team member proposed different ideas related to sustainability and recycling. Using maps with labeled axis we selected the best ideas within feasibility and impact, it can be seen in the [Mural](https://app.mural.co/t/moviles6857/m/moviles6857/1738590933274/6970a28a123390996a9e816c57dec10701ffb924?sender=ubc8895a850dc35a690c31781).
+
+To make the final decision, the social forums idea ranked higher, as it encourages community participation, centralizes valuable environmental information, and allows for future feature expansion like rewards and expert insights. This approach ensured that our final idea was practical, engaging, and impactful, aligning with both user needs and project feasibility.
 
 #### XY Empathy maps
 
@@ -34,5 +48,14 @@ For this process, we revisited the ideas that we originally had for the app's fe
 
 #### Description of the solution for the problem
 
-// TODO
-<!--- You mustprovide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved. --->
+Our solution is a social network-style application designed to centralize environmental knowledge and encourage sustainable habits within the community. The app allows users to share, vote, and discuss eco-friendly tips tailored to real-life constraints such as time, resources, and accessibility.
+
+How It Works:
+
+* Users can post sustainability tips, including recycling best practices, upcycling ideas, and waste reduction methods.
+* The most valuable and practical tips rise to the top through community voting, ensuring that the most relevant advice is easily accessible.
+* The app includes an interactive map of recycling locations in Bogotá, along with challenges and rewards to encourage real-world participation.
+* Users receive alerts about interactions with their posts, trending tips, and sustainability challenges.
+* Each user has an account where they can track their contributions, saved tips, and completed challenges.
+
+This solution empowers the community to educate itself, making sustainable habits more accessible and engaging. By crowdsourcing environmental knowledge, we ensure that the app remains relevant and useful for people from different backgrounds, ultimately fostering a culture of sustainability.
