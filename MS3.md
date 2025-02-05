@@ -15,7 +15,7 @@ For this process, we revisited the ideas that we originally had for the app's fe
 
 #### XY Empathy maps
 
-* [Empathy map 1 - Camilo](https://app.mural.co/t/workspace351950/m/workspace351950/1738594080386/8a40c38166832463655d3acd068642d4b7ba28d6?sender=ucb4e9d63cb0e2455d6ac5549)
+* [Empathy map 1 - Camilo](https://app.mural.co/t/workspace351950/m/workspace351950/1738594080386/7f73d5dcdeab114eea0f5cb9832d914ea5574daf?sender=ucb4e9d63cb0e2455d6ac5549)
 * [Empathy map 2 - Santi ](https://app.mural.co/t/moviles6857/m/moviles6857/1738690951948/9a65376fcc7e7cc62262ff67b02237b304c04d36?sender=ubc8895a850dc35a690c31781)
 * [Empathy map 3 - Paulina](https://app.mural.co/t/privadopaulina9712/m/privadopaulina9712/1738680585325/1bebce7fa239d5604ed81f150edb8195676ac6ed?sender=ue1f0fed9e73cf436c4e81475)
 * [Empathy map 4 - Juan](https://app.mural.co/t/todo2509/m/todo2509/1738713399422/304f029b409665a147dd08ae4fd297814b38a2a2?sender=u20555ee99360e5b355708225)
