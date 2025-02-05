@@ -33,7 +33,7 @@ To make the final decision, the social forums idea ranked higher, as it encourag
 * [Empathy map 2 - Santi ](https://app.mural.co/t/moviles6857/m/moviles6857/1738690951948/9a65376fcc7e7cc62262ff67b02237b304c04d36?sender=ubc8895a850dc35a690c31781)
 * [Empathy map 3 - Paulina](https://app.mural.co/t/privadopaulina9712/m/privadopaulina9712/1738680585325/1bebce7fa239d5604ed81f150edb8195676ac6ed?sender=ue1f0fed9e73cf436c4e81475)
 * [Empathy map 4 - Juan](https://app.mural.co/t/todo2509/m/todo2509/1738713399422/304f029b409665a147dd08ae4fd297814b38a2a2?sender=u20555ee99360e5b355708225)
-* [Empathy map 5 - Natalia](###)
+* [Empathy map 5 - Natalia](https://app.mural.co/t/ejercicio7126/m/ejercicio7126/1662578407985/2c81c444a129cda2d3ccf935c64bceeafe72a2f6?sender=u43932d5e91e1baf3bd100409)
 
 #### YX Personas
 
