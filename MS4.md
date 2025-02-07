@@ -2,27 +2,26 @@
 
 #### Selected problem description and proposed solution
 
-<!--- You have to write twoshortdescriptions, oneforthe problemselectedand theotherfor the proposed solution. --->
+<!--- You have to write two short descriptions, one for the problem selected and the other for the proposed solution. --->
 //TODO
 
 #### Extra persona
 
-<!--- You  have  to  add 1extra persona(Itmust be  ananalytics persona)for the problem. Ananalytic personais different from a perspective user. --->
+<!--- You  have  to  add 1 extra persona(It must be an analytics persona)for the problem. An analytic persona is different from a perspective user. --->
 //TODO
 
 ### Problem-Alternative-Solution (PAS)
 
-<!--- You have to include a Problems-Alternative-Solutions(PAS) diagram in your report. It must have at least YXPAS. 10 PAS --->
+<!--- You have to include a Problems-Alternative-Solutions(PAS) diagram in your report. It must have at least YX PAS. 10 PAS --->
 //TODO
 
 #### Context Canvas
 
-<!--- You  have  to provideaContext  Canvasfor  the  selected problem. --->
-//TODO
+![ModelCanvas drawio](https://github.com/user-attachments/assets/78a6e6b8-010b-4883-a0f4-3569e121ec7a)
 
 #### Business questions
 
-<!--- You have todeliver 10business questions. It musthave at least the specified number of questions per type as follows:•Type 1:1 question •Type 2:4questions •Type 3:3questions •Type 4:1question •Type 5:  1question ---> 
+<!--- You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows:•Type 1:1 question •Type 2:4questions •Type 3:3questions •Type 4:1question •Type 5:  1question ---> 
 //TODO
 
 #### VD MAP
