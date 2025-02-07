@@ -6,7 +6,7 @@
 
 > * [MS2](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS2)
 > * [MS3](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS3)
-> * [MS4](####)
+> * [MS4](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS4)
 
 
 ***
