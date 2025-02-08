@@ -41,6 +41,8 @@ To make the final decision, the social forums idea ranked higher, as it encourag
 
 > [Persona 1.pdf](https://github.com/user-attachments/files/18673331/Persona.1.pdf)
 
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/44c30327-ab78-4799-8dd1-9c234a996622" />
+
 * Persona 2
 
 > <img width="800" alt="image" src="https://github.com/user-attachments/assets/4b7c75f2-6d5a-478a-a2fd-b96f2ecb6a5d" />
