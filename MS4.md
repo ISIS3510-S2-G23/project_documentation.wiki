@@ -31,7 +31,7 @@ We propose a mobile application that serves as a community-driven platform for s
 | Problem | Alternative | Solution |
 | ---- | --- | ---- |
 | I need to include plant-based foods that are not too expensive and taste good | Online recipes that usually contain products that are not sold in my local supermarkets or are very expensive | A source of information fed by the same community in which I live to find products that suit my needs | 
-| I | I  | An  | 
+| I need to find people to accompany me to a global warming awareness workshop | I post it on my social networks without knowing who the audience will be | A community of people interested in global warming who can see my posts about it | 
  
 
 #### Context Canvas
