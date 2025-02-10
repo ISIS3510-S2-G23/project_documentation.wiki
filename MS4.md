@@ -27,6 +27,13 @@ We propose a mobile application that serves as a community-driven platform for s
 | I need to find new ways to reuse old college materials and supplies to save money | I spend a lot of time looking online. Sometimes I can't find anything useful so I have to buy new supplies and dispose the old ones | A list of posts related to recycling and reusing household materials. Using tags you can find posts related to college or college supplies faster | 
 | I found a new recycling facility that actually processes materials in order to optimize the amount that is salvaged and I want to share it with people | I post about it on X, IG and YT, but my posts have little to no reach | An app that allows users to add recycling points to an interactive maps, so that when other users want to look for places to recycle they can find them easily | 
  
+
+| Problem | Alternative | Solution |
+| ---- | --- | ---- |
+| I need to include plant-based foods that are not too expensive and taste good | Online recipes that usually contain products that are not sold in my local supermarkets or are very expensive | A source of information fed by the same community in which I live to find products that suit my needs | 
+| I | I  | An  | 
+ 
+
 #### Context Canvas
 
 ![ModelCanvas drawio](https://github.com/user-attachments/assets/78a6e6b8-010b-4883-a0f4-3569e121ec7a)
