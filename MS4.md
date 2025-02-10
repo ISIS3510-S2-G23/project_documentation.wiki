@@ -2,8 +2,13 @@
 
 #### Selected problem description and proposed solution
 
-<!--- You have to write two short descriptions, one for the problem selected and the other for the proposed solution. --->
-//TODO
+_Problem Description_
+
+Many people want to adopt more sustainable habits but struggle due to a lack of centralized, accessible information on recycling, circular economy, and environmentally friendly practices. Existing tips are often impractical for individuals with limited time and resources, making it difficult to take meaningful action. Additionally, recycling points exist in cities like Bogotá, but many residents are unaware of their locations or how to properly dispose of specific materials.
+
+_Proposed Solution_
+
+We propose a mobile application that serves as a community-driven platform for sharing practical environmental tips and locating nearby recycling points. Users can contribute and upvote the most relevant sustainability advice, ensuring visibility for the best suggestions. The app will also provide an interactive map of recycling points, reward users for eco-friendly actions, and foster a digital community that promotes sustainable living tailored to real-world constraints.
 
 #### Extra persona
 
