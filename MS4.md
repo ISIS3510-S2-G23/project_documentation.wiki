@@ -34,6 +34,11 @@ We propose a mobile application that serves as a community-driven platform for s
 | I need to find people to accompany me to a global warming awareness workshop | I post it on my social networks without knowing who the audience will be | A community of people interested in global warming who can see my posts about it | 
  
 
+| Problem | Alternative | Solution |
+| ---- | --- | ---- |
+| I want to recycle more efficiently, but I don’t know which materials are actually recyclable or how to separate them properly | I search for information online, but sources often contradict each other, and it takes a lot of time to verify what is correct | A community-driven app where users can share verified recycling tips and best practices, ensuring that information is accurate and relevant to their local recycling systems | 
+| I want to earn rewards for my recycling efforts but don’t know where or how to track my progress | I manually log my recycling habits or participate in small-scale programs that offer little to no incentives | A gamified app that tracks recycling activities through user participation, rewarding engagement with points that can be exchanged for discounts, coupons, or eco-friendly products | 
+
 #### Context Canvas
 
 ![ModelCanvas drawio](https://github.com/user-attachments/assets/78a6e6b8-010b-4883-a0f4-3569e121ec7a)
