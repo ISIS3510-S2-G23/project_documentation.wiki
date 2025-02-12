@@ -17,10 +17,6 @@ We propose a mobile application that serves as a community-driven platform for s
 
 ### Problem-Alternative-Solution (PAS)
 
-<!--- You have to include a Problems-Alternative-Solutions(PAS) diagram in your report. It must have at least YX PAS. 10 PAS --->
-//TODO
-
-
 
 | Problem | Alternative | Solution |
 | ---- | --- | ---- |
