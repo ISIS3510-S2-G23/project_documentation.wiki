@@ -64,7 +64,7 @@ We propose a mobile application that serves as a community-driven platform for s
 | 3  | How many users interact with upvotes or comments in the posts? | Measure the use of upvoting features to refine ranking algorithms for relevant tips. |
 | 3, 4  | How many users enable push notifications for recycling reminders? | 3: Assess the effectiveness of reminders and whether they encourage real-world actions. 4: Identify products that may interest the user related to sustainable living in order to sell that information|
 | 3  | How many posts include media (video, images)? | Monitors if pictures and videos are used by the community. |
-| 4  | What are the most searched recycling locations, and can we collaborate with local organizations to promote verified drop-off points? | Form partnerships with recycling facilities or eco-friendly businesses. |
+| 4  | What are the most searched recycling locations? | The possibility to form partnerships with recycling facilities or eco-friendly businesses. |
 | 5  | TODO | TODO |
 
 
