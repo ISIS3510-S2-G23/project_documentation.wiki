@@ -54,18 +54,18 @@ We propose a mobile application that serves as a community-driven platform for s
 <!--- You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows:•Type 1:1 question •Type 2:4questions •Type 3:3questions •Type 4:1question •Type 5:  1question ---> 
 //TODO
 
-| Type ## | Question | Purpose |
+| Type | Question | Purpose |
 |---------|----------|---------|
-| Type 1  | What is the average loading time of the app home page, does it exceed our target of 2 seconds? | Monitor app performance and stability to ensure a smooth user experience. |
-| Type 2  | TODO | TODO |
-| Type 2  | TODO | TODO |
-| Type 2  | TODO | TODO |
-| Type 2  | TODO | TODO |
-| Type 3  | How many users interact with upvotes or comments in the posts? | Measure the use of upvoting features to refine ranking algorithms for relevant tips. |
-| Type 3  | How many users enable push notifications for recycling reminders? | Assess the effectiveness of reminders and whether they encourage real-world actions. |
-| Type 3  | How many posts include media (video, images)? | Monitors if pictures and videos are used by the community. |
-| Type 4  | What are the most searched recycling locations, and can we collaborate with local organizations to promote verified drop-off points? | Form partnerships with recycling facilities or eco-friendly businesses. |
-| Type 5  | TODO | TODO |
+| 1  | What is the average loading time of the app home page, does it exceed our target of 2 seconds? | Monitor app performance and stability to ensure a smooth user experience. |
+| 2  | TODO | TODO |
+| 2  | TODO | TODO |
+| 2  | TODO | TODO |
+| 2  | TODO | TODO |
+| 3  | How many users interact with upvotes or comments in the posts? | Measure the use of upvoting features to refine ranking algorithms for relevant tips. |
+| 3  | How many users enable push notifications for recycling reminders? | Assess the effectiveness of reminders and whether they encourage real-world actions. |
+| 3  | How many posts include media (video, images)? | Monitors if pictures and videos are used by the community. |
+| 4  | What are the most searched recycling locations, and can we collaborate with local organizations to promote verified drop-off points? | Form partnerships with recycling facilities or eco-friendly businesses. |
+| 5  | TODO | TODO |
 
 
 #### VD MAP
