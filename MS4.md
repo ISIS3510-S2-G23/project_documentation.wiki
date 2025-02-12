@@ -57,7 +57,7 @@ We propose a mobile application that serves as a community-driven platform for s
 | Type | Question | Purpose |
 |---------|----------|---------|
 | 1  | What is the average loading time of the app home page, does it exceed our target of 2 seconds? | Monitor app performance and stability to ensure a smooth user experience. |
-| 2  | TODO | TODO |
+| 2  | How many tags do posts have on average? | It allows us as a business to change the tags so that they are more or less general and that the user can easily find a topic that is related to their post. |
 | 2  | TODO | TODO |
 | 2  | TODO | TODO |
 | 2  | TODO | TODO |
