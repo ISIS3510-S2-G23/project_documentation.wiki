@@ -54,6 +54,20 @@ We propose a mobile application that serves as a community-driven platform for s
 <!--- You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows:•Type 1:1 question •Type 2:4questions •Type 3:3questions •Type 4:1question •Type 5:  1question ---> 
 //TODO
 
+| Type ## | Question | Purpose |
+|---------|----------|---------|
+| Type 1  | What is the average loading time of the app, and does it exceed our target of 2 seconds? | Monitor app performance and stability to ensure a smooth user experience. |
+| Type 2  | How frequently do users search for nearby recycling points, and in which locations do they search the most? | Prioritize updates to the database of recycling points and provide better recommendations. |
+| Type 2  | What percentage of users complete sustainability challenges, and which challenges have the highest engagement? | Identify which gamification elements work best and improve participation. |
+| Type 2  | How many users interact with sustainability tips through upvotes or comments? | Measure engagement with educational content and refine ranking algorithms for relevant tips. |
+| Type 2  | How many users enable push notifications for recycling reminders, and do they actually act upon them? | Assess the effectiveness of reminders and whether they encourage real-world actions. |
+| Type 3  | Which app features (challenges, recycling map, tips, community forum) have the least interaction, and should they be improved or removed? | Optimize the app by identifying underperforming features. |
+| Type 3  | What feedback do users give in-app regarding usability and navigation, and what are the most common complaints? | Refine the UI/UX design to improve overall user satisfaction. |
+| Type 3  | Which types of posts (video, text, images) generate the most engagement in the sustainability community? | Guide content strategy to improve user participation. |
+| Type 4  | What are the most searched recycling locations, and can we collaborate with local organizations to promote verified drop-off points? | Form partnerships with recycling facilities or eco-friendly businesses. |
+| Type 5  | Which demographic groups (age, location, interests) engage the most with sustainability content, and how can we personalize the app experience for them? | Improve user experience through targeted content delivery and potential external partnerships. |
+
+
 #### VD MAP
 
 <!--- You  must  provide a  VD  Map.  It  must  display  all the 10business  questions  (previously  defined).  Thedata  sources  used must  be obtainable through the designedsolution or must bepublicly available --->
