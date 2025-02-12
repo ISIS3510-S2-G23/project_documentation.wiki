@@ -44,6 +44,10 @@ We propose a mobile application that serves as a community-driven platform for s
 | I want to reduce my plastic waste when shopping, but I don’t always remember to bring reusable bags or containers. | I try to remember, but sometimes I forget, so I end up using plastic bags. Some stores don’t offer plastic-free alternatives. | A mobile app that sends reminders when entering a store and provides a directory of stores that offer plastic-free alternatives or incentives for bringing reusable items. |
 | I need to properly dispose of electronic waste (old chargers, batteries, and gadgets), but I don’t know where the nearest e-waste collection points are. | I either store them at home indefinitely or throw them in regular trash because I don’t know where to take them. | An interactive map within the app that shows the nearest verified e-waste collection centers and provides disposal guidelines for different types of electronic waste. |
 
+| **Problem** | **Alternative** | **Solution** |
+|------------|---------------|-------------|
+| I want to repurpose my old furniture instead of throwing it away, but I lack the skills or ideas to refurbish it. | I watch DIY videos online, but many require expensive tools or skills I don’t have. | A community-driven app where users share simple, budget-friendly upcycling tutorials and connect with local workshops that offer furniture repair or repurposing services. |
+| I want to compost my food waste, but I live in an apartment and don’t have access to a backyard. | I try to compost indoors, but it’s complicated, messy, and I don’t know where to take the composted material. | An app that connects users with local composting programs, drop-off points, and community gardens that accept organic waste, along with guides on indoor composting solutions like bokashi or worm bins. |
 
 #### Context Canvas
 
