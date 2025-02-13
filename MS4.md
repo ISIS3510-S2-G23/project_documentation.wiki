@@ -13,7 +13,8 @@ We propose a mobile application that serves as a community-driven platform for s
 #### Extra persona
 
 <!--- You  have  to  add 1 extra persona(It must be an analytics persona)for the problem. An analytic persona is different from a perspective user. --->
-//TODO
+![PersonaAnalitica drawio](https://github.com/user-attachments/assets/92dddc74-aba6-40f5-88f8-4fe068c30f31)
+
 
 ### Problem-Alternative-Solution (PAS)
 
