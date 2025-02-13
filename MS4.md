@@ -59,9 +59,9 @@ We propose a mobile application that serves as a community-driven platform for s
 |---------|----------|---------|
 | 1  | How long does the application take to launch? | Monitor app performance and stability to ensure a smooth user experience. |
 | 2  | How many tags do posts have on average? | It allows us as a business to change the tags so that they are more or less general and that the user can easily find a topic that is related to their post. |
+| 1  | How many problems are the users reporting per week? | It helps determine whether the user are having a smooth experience when using the app |
 | 2  | TODO | TODO |
-| 2  | TODO | TODO |
-| 2  | TODO | TODO |
+| 4  | How many times a day in average is a user accessing the app to view content?  | Determina el tráfico de la aplicación y su potencial de monetización |
 | 3, 4  | How many users interact with upvotes or comments in the posts? | 3: Measure the use of upvoting features to refine ranking algorithms for relevant tips. 4: Identify products that may interest the user related to sustainable living in order to sell that information|
 | 3  | How many users enable push notifications for recycling reminders? |  Assess the effectiveness of reminders and whether they encourage real-world actions.|
 | 3  | How many posts include media (video, images)? | Monitors if pictures and videos are used by the community. |
