@@ -57,13 +57,15 @@ We propose a mobile application that serves as a community-driven platform for s
 
 #### VD MAP
 
-![VD_map drawio](https://github.com/user-attachments/assets/e4d158c3-bffd-4c30-8277-1da778ac3131)
+![VDMap drawio](https://github.com/user-attachments/assets/40a63337-9a73-42b3-bec1-f743c411948a)
+
 > _User DB_ stores user metadata associated with user usage of the app
 
 > _Posts DB_ stores metadata associated with the homepage and the posts that users put in the app
 
 > _NR DB_ is a New Relic associated DB making possible to log erros and warnings from the app usage
 
+> _Locations DB_ Stores the coordinates of each recycling point
 
 
 
