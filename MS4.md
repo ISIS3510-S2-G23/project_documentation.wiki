@@ -45,7 +45,7 @@ We propose a mobile application that serves as a community-driven platform for s
 | 2    | What percentage of the content uploaded is actually categorized by the user? | Categorization can indicate if the app is showing relevant content |
 | 2    | How many tags do posts have on average? | It allows us as a business to change the tags so that they are more or less general and that the user can easily find a topic that is related to their post. |
 | 2    | What are the top 3 most popular tags among users? | If we know that they are important tags, we can invest more resources in increasing their visualization. The most important tags indicate to third parties what types of products users may be interested in |
-| 2    | Where are the least visited recycling pints located? | If we know which locations are visited or viewed the least we can investigate if it is a matter of visibility, description, or physical location, we can invest resources so that they become more attractive to users |
+| 2    | Where are the least visited recycling points located? | If we know which locations are visited or viewed the least we can investigate if it is a matter of visibility, description, or physical location, we can invest resources so that they become more attractive to users |
 | 3    | How many users enable push notifications for recycling reminders? | Assess the effectiveness of reminders and whether they encourage real-world actions |
 | 3    | How many posts include media (video, images)? | Monitors if pictures and videos are used by the community or if we should limit the users' options for multimedia |
 | 3    | How many times a day on average is a user accessing the app to view content? | Determine the app's traffic and its monetization potential |
