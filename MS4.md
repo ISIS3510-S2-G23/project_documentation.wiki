@@ -38,9 +38,6 @@ We propose a mobile application that serves as a community-driven platform for s
 
 #### Business questions
 
-<!--- You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows:•Type 1:1 question •Type 2:4questions •Type 3:3questions •Type 4:1question •Type 5:  1question ---> 
-//TODO
-
 | Type | Question | Purpose |
 |------|----------|---------|
 | 1    | How long does the application take to launch? | Monitor app performance and stability to detect possible bugs |
