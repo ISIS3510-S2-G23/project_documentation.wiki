@@ -1,17 +1,8 @@
-### Micro-Sprint 4.1
-Content for Micro-Sprint 4.1
+## MicroSprints Index
 
----
+* ##### [MicroSprint 13](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS13)
+* ##### [MicroSprint 14](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS14)
+* ##### [MicroSprint 15](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS15)
+* ##### [MicroSprint 16](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS16)
 
-### Micro-Sprint 4.2
-Content for Micro-Sprint 4.2
-
----
-
-### Micro-Sprint 4.3
-Content for Micro-Sprint 4.3
-
----
-
-### Micro-Sprint 4.4
-Content for Micro-Sprint 4.4
+## Content
