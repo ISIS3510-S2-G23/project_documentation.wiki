@@ -52,5 +52,16 @@ The prototype can be tested in the next [link](https://www.figma.com/proto/1JrQd
 
 #### navigational patterns
 
-//TODO
+For a mobile app, it is recommended using a linear navigation pattern or a hierarchical pattern, it is possible to use both on a mixed linear-hierarchical pattern, and that is the pattern we opt for.
+
+Linear navigation is used on the first screens: Walkthrough, login/signup, hierarchical navigation can be seemed in the navbar on the home page and other tabs in the navbar, also, making a post can be accessed through any of the tabs but not all the tabs could be accessed in the make a post screen, being hierarchical.
+
+A diagram of a mixed linear-hierarchical pattern is above:
+
+> <img width="350" alt="image" src="https://github.com/user-attachments/assets/d4b4735d-fd63-4eb5-97e5-1d120149c8f3">
+
+Navigation model is the following:
+
+> <img width="1100" alt="image" src="https://github.com/user-attachments/assets/3c2fa4c2-d0ed-4145-b5e6-4c4484ed9e11">
+
 
