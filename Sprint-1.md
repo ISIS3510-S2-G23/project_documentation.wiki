@@ -71,7 +71,22 @@ The solution is a mobile application that acts as a social network for environme
 
 ### Business questions
 
-//TODO
+|------|----------|---------|
+| 1    | What is the most common reason for app terminations (e.g., force closes, out-of-memory errors)? | As a development team, this helps us determine where we should focus our efforts to improve app performance |
+| 1    | How long does the app take to launch? | This information allows us to monitor app performance and stability to detect potential bugs. |
+| 2    | What percentage of the content uploaded is actually categorized by users? | This can indicate if the categorization system used in the app is appealing to the users |
+| 2    | Do users engage more with content when we introduce tooltips or in-app guidance? | If so, it provides a direct way to improve the user experience |
+| 2    | Do users who personalize their settings stay in the app longer than those who don’t | It indicates whether the custom settings can improving the users experience  |
+| 2    | Which steps in the onboarding process cause the most drop-offs? | Identifying the exact point where a user stops using the app helps us determine where to make changes to improve their experience. |
+| 3    | How many users enable push notifications for recycling reminders?  | Assess the effectiveness of reminders and whether they encourage real-world actions |
+| 3    |  How many posts include media (video, images)?  | This helps determine whether users actively engage with multimedia or if we should limit media upload options |
+| 3    | Do users who apply filters spend more time in the app than those who don’t? | In theory, filtering content should lead to more relevant results and increased engagement. If this is not the case, it may indicate that the current filters are inadequate or that more advanced filters are needed |
+| 3    | What are the most commonly asked questions about app functionality? | We can add it to a frequent Q&A section |
+| 4    | How many times a day does a user access the app to view content? | Determine the app's traffic and its monetization potential |
+| 4    | What are the most searched recycling locations? | This information opens the possibility to form partnerships with recycling facilities or eco-friendly businesses |
+| 5    | What percentage of users stop using a feature after experiencing a crash? | On one hand, it helps us identify errors introduced by new code. On the other hand, it allows us to determine whether a feature is underused due to poor design or technical issues |
+| 5    | How many users interact with upvotes or comments on posts? | This helps measure engagement with upvoting features to refine ranking algorithms for relevant tips. Additionally, it identifies products related to sustainable living that may interest users, offering potential monetization opportunities.
+ |
 
 ### VD map
 
