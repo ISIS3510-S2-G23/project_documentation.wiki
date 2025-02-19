@@ -71,6 +71,7 @@ The solution is a mobile application that acts as a social network for environme
 
 ### Business questions
 
+| **Type** | **Question** | **Purpose** |
 |------|----------|---------|
 | 1    | What is the most common reason for app terminations (e.g., force closes, out-of-memory errors)? | As a development team, this helps us determine where we should focus our efforts to improve app performance |
 | 1    | How long does the app take to launch? | This information allows us to monitor app performance and stability to detect potential bugs. |
@@ -85,8 +86,7 @@ The solution is a mobile application that acts as a social network for environme
 | 4    | How many times a day does a user access the app to view content? | Determine the app's traffic and its monetization potential |
 | 4    | What are the most searched recycling locations? | This information opens the possibility to form partnerships with recycling facilities or eco-friendly businesses |
 | 5    | What percentage of users stop using a feature after experiencing a crash? | On one hand, it helps us identify errors introduced by new code. On the other hand, it allows us to determine whether a feature is underused due to poor design or technical issues |
-| 5    | How many users interact with upvotes or comments on posts? | This helps measure engagement with upvoting features to refine ranking algorithms for relevant tips. Additionally, it identifies products related to sustainable living that may interest users, offering potential monetization opportunities.
- |
+| 5    | How many users interact with upvotes or comments on posts? | This helps measure engagement with upvoting features to refine ranking algorithms for relevant tips. Additionally, it identifies products related to sustainable living that may interest users, offering potential monetization opportunities.|
 
 ### VD map
 
