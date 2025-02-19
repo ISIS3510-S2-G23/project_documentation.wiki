@@ -77,7 +77,7 @@ The solution is a mobile application that acts as a social network for environme
 | 1    | How long does the app take to launch? | This information allows us to monitor app performance and stability to detect potential bugs. |
 | 2    | What percentage of the content uploaded is actually categorized by users? | This can indicate if the categorization system used in the app is appealing to the users |
 | 2    | Do users engage more with content when we introduce tooltips or in-app guidance? | If so, it provides a direct way to improve the user experience |
-| 2    | Do users who personalize their settings stay in the app longer than those who don’t | It indicates whether the custom settings can improving the users experience  |
+| 2    | Do users who personalize their settings stay in the app longer than those who don’t? | It indicates whether the custom settings can improving the users experience  |
 | 2    | Which steps in the onboarding process cause the most drop-offs? | Identifying the exact point where a user stops using the app helps us determine where to make changes to improve their experience. |
 | 3    | How many users enable push notifications for recycling reminders?  | Assess the effectiveness of reminders and whether they encourage real-world actions |
 | 3    |  How many posts include media (video, images)?  | This helps determine whether users actively engage with multimedia or if we should limit media upload options |
