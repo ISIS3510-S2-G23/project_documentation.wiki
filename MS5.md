@@ -90,4 +90,4 @@ Here are two notable design components of the Rappi app:
 Real-Time GPS Tracking: The app sses the phone GPS sensor to show real-time order tracking from restaurant to customer, and also if you have different addresses, the app knows where are you and you don't have to change your address manually. It is cool because users get live updates on where their food is, and delivery drivers can optimize routes based on real-time traffic data.
 
 ### Figma prototype
-* [link](https://www.figma.com/proto/EZfgRgS1DORc0hGV5VZZbC/Mockup?node-id=5-1140&t=vOhOdFYQFfOFAx5Z-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=5%3A1140)
+* [link](https://www.figma.com/proto/1JrQdX137w8g2R1CXgbhBp/App-Recicle-Upcycle?node-id=118-3532&t=FMHZhiMdezMIoSVb-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=118%3A3532)
