@@ -12,7 +12,7 @@ Another key aspect of our solution is its focus on sustainability and awareness.
 
 #### color palette
 
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/8e7e88e6-eaba-4b55-88a4-0a28c25efdaf" />
+<img width="1100" alt="image" src="https://github.com/user-attachments/assets/3e48f09e-d487-47c1-9640-b4c527ab17c3" />
 
 The palette was built based on different UX color theories and aspects listed above:
 
@@ -35,9 +35,19 @@ The palette was built based on different UX color theories and aspects listed ab
 
 #### fonts
 
-Since texts in our app are not long, we consider using a rounded font such as **Poppins**, it is known to be visibly attractive but not easy to read in large texts, but we evaluated the max length in our app and it seems not to affect accessibility (texts are eysy to read). A demonstration of the font is the following:
+Using Roboto for components and Inter for text in the app is a strategic choice aimed at enhancing readability, usability, and overall user experience.
 
-> <img width="350" alt="image" src="https://github.com/user-attachments/assets/70f684a5-a156-417d-a9bb-4ac1881e2537">
+Its slightly technical appearance aligns well with structured UI elements, making interactions clear and efficient.
+
+On the other hand, Inter is optimized for on-screen reading, making it ideal for longer text sections such as paragraphs, descriptions, and instructions. Its open shapes, balanced letter-spacing, and smooth curves enhance readability, reducing eye strain and improving user engagement with textual content.
+
+Using both fonts creates a natural visual hierarchy. Roboto’s structured design makes UI elements distinct and easy to recognize, while Inter’s softer, more humanist style ensures that reading long-form content remains comfortable.
+
+Both fonts are widely supported across platforms, ensuring consistency in design. Additionally, they comply with accessibility standards, supporting multiple languages and improving readability for diverse users.
+
+By combining Roboto for components and Inter for text, the app achieves a balance between functionality and aesthetics, resulting in a modern, user-friendly, and visually appealing interface.
+
+> <img width="850" alt="image" src="https://github.com/user-attachments/assets/bb7d9bfd-e742-4a6a-b94a-133a338773f7">
 
 #### icons and images
 
@@ -48,7 +58,7 @@ Since the app theme is modern and light, we opt for using simple vector images f
 
 #### UI prototype
 
-The prototype can be tested in the next [link](https://www.figma.com/proto/1JrQdX137w8g2R1CXgbhBp/App-Recicle%2FUpcycle?node-id=8-17&p=f&t=m24NzUpE9iaZ8cc6-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A17).
+The prototype can be tested in the next [link](https://www.figma.com/proto/1JrQdX137w8g2R1CXgbhBp/App-Recicle-Upcycle?node-id=118-3532&t=FMHZhiMdezMIoSVb-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=118%3A3532). Also, the complete Figma file with the design system can be seen in this [link](https://www.figma.com/design/1JrQdX137w8g2R1CXgbhBp/App-Recicle%2FUpcycle?node-id=118-23&t=FMHZhiMdezMIoSVb-1)
 
 #### navigational patterns
 
