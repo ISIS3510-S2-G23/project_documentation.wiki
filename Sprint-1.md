@@ -45,7 +45,7 @@ The solution is a mobile application that acts as a social network for environme
 
 ![ModelCanvas drawio](https://github.com/user-attachments/assets/78a6e6b8-010b-4883-a0f4-3569e121ec7a)
 
-### XY Personas: 2 prospective personas and an Analytics persona
+### XZ Personas: 2 prospective personas and an Analytics persona
 
 * Prspective persona 1 (C2 paper workshop)
 
