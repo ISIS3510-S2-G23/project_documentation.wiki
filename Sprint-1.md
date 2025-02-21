@@ -78,7 +78,7 @@ The solution is a mobile application that acts as a social network for environme
 | 2    | What percentage of the content uploaded is actually categorized by users? | This can indicate if the categorization system used in the app is appealing to the users |
 | 2    | How many days have passed since the last post interaction (post/comment) by the user? | It allows both the users and the development team to understand variance in engagement. For the business, it helps identify which users have had a decline in engagement. For users, it incentivizes them to participate again  |
 | 2    | Where are the least viewed recycling points located? | If we know which locations are visited or viewed the least we can investigate if it is a matter of visibility, description, or physical location, and we can invest resources so that they become more attractive to users. From the user's perspective it can incentivize them to explore new locations  |
-| 2    | What are the top 3 most popular tags among users? | If we know that they are important tags, we can invest more resources in increasing their visualization. The most important tags indicate to third parties what types of products users may be interested in  |
+| 2    | Which is the least used settings feature? | It helps us decide whether specific personalization features are necessary for improving user experience.   |
 | 3    | How many users enable push notifications for recycling reminders?  | Assess the effectiveness of reminders and whether they encourage real-world actions |
 | 3    |  How many posts include media (video, images)?  | This helps determine whether users actively engage with multimedia or if we should limit media upload options |
 | 3    | Do users who apply filters spend more time in the app than those who don’t? | In theory, filtering content should lead to more relevant results and increased engagement. If this is not the case, it may indicate that the current filters are inadequate or that more advanced filters are needed |
@@ -90,13 +90,13 @@ The solution is a mobile application that acts as a social network for environme
 
 ### VD map
 
-![VD_Sprint1](https://github.com/user-attachments/assets/1c6de518-bc60-45e1-aea0-6d00d16a22c9)
+![VD_map drawio](https://github.com/user-attachments/assets/98526999-4f91-43d4-9532-6c59188a05de)
 
 > _User DB_ stores user metadata associated with user usage of the app
 
 > _Posts DB_ stores metadata associated with the homepage and the posts that users put in the app
 
-> _NR DB_ is a New Relic associated DB making possible to log errors and warnings from the app usage
+> _Firebase DB_ is a Firebase DB making possible to log errors and warnings from the app usage
 
 > _Locations DB_ Stores the coordinates of each recycling point
 
