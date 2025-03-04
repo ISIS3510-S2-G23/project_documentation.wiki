@@ -16,7 +16,7 @@ Ultimately, by combining **smart features** with **CAS**, *Ecosphere* removes ba
 
 [Figma functional prototype](https://www.figma.com/proto/1JrQdX137w8g2R1CXgbhBp/App-Recicle%2FUpcycle?node-id=118-3532&p=f&t=kI9vDWyXOGGSAU2r-1&scaling=scale-down&content-scaling=fixed&page-id=118%3A22&starting-point-node-id=118%3A3532)
 | View | Mockup |
-|---|---|
+| --- | --- |
 | 1. Walktrough | <img height="400" alt="image" src="https://github.com/user-attachments/assets/84e675be-1c58-4d22-8dad-37df6f3adb4d" /> <img height="400" alt="image" src="https://github.com/user-attachments/assets/f182444c-179a-43be-9875-97e678dfcc09" /> <img height="400" alt="image" src="https://github.com/user-attachments/assets/cdd2c513-e0a0-47ff-a1dc-621b40add9d4" />|
 | 2. Login | <img height="400" alt="image" src="https://github.com/user-attachments/assets/54e72ae5-613d-43ce-9884-8aeb2363cdfb" /> |
 | 3. Signup | <img height="400" alt="image" src="https://github.com/user-attachments/assets/1747ee71-0722-439c-a086-83c0a4fcb6b2" /> |
