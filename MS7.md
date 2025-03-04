@@ -13,16 +13,18 @@ Furthermore, by collecting and analyzing recycling data, *Ecosphere* generates v
 Ultimately, by combining **smart features** with **CAS**, *Ecosphere* removes barriers to recycling, making it more convenient, engaging, and effective. This not only encourages greater user participation but also contributes to a more sustainable environment through data-driven decision-making and community involvement.
 
 ### Mockups (10)
+![image](https://github.com/user-attachments/assets/82e6ff74-6e55-4693-898a-ad82f4de4431)
 
 | View | Mockup |
 |---|---|
-| 1 |  |
-| 2 |  |
-| 3 |  |
-| 4 |  |
-| 5 |  |
-| 6 |  |
-| 7 |  |
-| 8 |  |
-| 9 |  |
-| 10 |  |
+| 1. Walktrough | <img height="400" alt="image" src="https://github.com/user-attachments/assets/84e675be-1c58-4d22-8dad-37df6f3adb4d" /> <img height="400" alt="image" src="https://github.com/user-attachments/assets/f182444c-179a-43be-9875-97e678dfcc09" /> <img height="400" alt="image" src="https://github.com/user-attachments/assets/cdd2c513-e0a0-47ff-a1dc-621b40add9d4" />|
+| 2. Login | <img height="400" alt="image" src="https://github.com/user-attachments/assets/54e72ae5-613d-43ce-9884-8aeb2363cdfb" /> |
+| 3. Signup | <img height="400" alt="image" src="https://github.com/user-attachments/assets/1747ee71-0722-439c-a086-83c0a4fcb6b2" /> |
+| 4. Initial user preferences | <img height="400" alt="image" src="https://github.com/user-attachments/assets/c9be6412-68b1-4b54-b485-3d4533c50982" /> |
+| 5. Home | <img height="400" alt="image" src="https://github.com/user-attachments/assets/42eed5d1-bdc4-4591-adf7-8964f7e00324" /> <img height="400" alt="image" src="https://github.com/user-attachments/assets/82e6ff74-6e55-4693-898a-ad82f4de4431" /> |
+| 6. Points/Points near me | <img height="400" alt="image" src="" /> |
+| 7. Points/Challenges | <img height="400" alt="image" src="" /> |
+| 8. Points/Rewards | <img height="400" alt="image" src="" /> |
+| 9. Notifications | <img height="400" alt="image" src="" /> |
+| 10. Settings | <img height="400" alt="image" src="" /> |
+| 10. Add post | <img height="400" alt="image" src="" /> |
