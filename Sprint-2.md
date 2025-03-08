@@ -7,7 +7,7 @@
 
 ## Content
 
-### Business questions (BQs)
+### Business questions (BQs) to implement/implemeted in Analytics Pipeline
 
 | **Type** | **Question** | **Purpose** |
 |------|----------|---------|
@@ -18,16 +18,27 @@
 | 3 | Which is the least used settings feature? | It helps us decide whether specific personalization features are necessary for improving user experience.   |
 | 5 | How many users interact with upvotes or comments on posts? | This helps measure engagement with upvoting features to refine ranking algorithms for relevant tips. Additionally, it identifies products related to sustainable living that may interest users, offering potential monetization opportunities.|
 
-### Analytics  pipeline (AP) design
+### Analytics pipeline (AP) design
 
-### Architectural  design  (AD)
+//TODO
+
+### Architectural design (AD)
+
+//TODO
+
+Implemented architectural patterns on the design
+> 1.
+> 2. 
+> 3. 
+> 4. 
+> 5. 
 
 ###  List of implemented features (IF)
 
 | Implemented feature | functionality specialization | Description |
 | --- | --- | --- |
 | Adding photos from camera on posts | uses a sensor in the phone | User can upload a photo taken by the phone's camera for uploading the image on the post |
-| Home/posts page | answers type 2 question | We can see the most popular tags among users, interactions with the UI demosntrating the general UX and how our users interact generally with the app |
+| Home/posts page | answers type 2 question | We can see the most popular tags among users, interactions with the UI demonstrating the general UX and how our users interact generally with the app |
 | Challenges suggestions based on user's location | is context aware | Use sensors to perceive a situation, match sensory stimuli to a context, trigger actions based on the recognized context and adapt their behavior based on changes in their operating context |
 | Object recognition for validating challenges | is considered smart feature | Uses 'intelligent' image recognition mixed with the camera's sensor to recognize what object we are recycling, and validates with geolocalization if the user is in the correct location |
 | Login/Signup | allows users authentication | Implements authentication with email and password |
