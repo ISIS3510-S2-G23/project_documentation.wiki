@@ -43,3 +43,7 @@ Implemented architectural patterns on the design
 | Object recognition for validating challenges | is considered smart feature | Uses 'intelligent' image recognition mixed with the camera's sensor to recognize what object we are recycling, and validates with geolocalization if the user is in the correct location |
 | Login/Signup | allows users authentication | Implements authentication with email and password |
 | Points near me using Google Maps services | uses external services | Uses Google Maps services to know what recycling points are near me |
+
+### Ethics video
+
+//TODO
