@@ -27,11 +27,11 @@
 //TODO
 
 Implemented architectural patterns on the design
-> 1.
-> 2. 
-> 3. 
-> 4. 
-> 5. 
+> 1. Model, View, Viewmodel (MVVM)
+> 2. Application Service
+> 3. Factory
+> 4. Repository
+> 5. Provider
 
 ###  List of implemented features (IF)
 
