@@ -19,18 +19,71 @@
 
 ### Analytics pipeline (AP) design
 
-//TODO
+<img src="https://github.com/user-attachments/assets/f9053c34-ce33-4a40-b0ce-be88c4ac647f" alt="analitics pipeline" height="450px">
+
+#### 1. Data Collection  
+##### Technologies:  
+- Firebase Analytics  
+- Firebase Firestore Triggers  
+- Firebase Crashlytics  
+
+##### Process:  
+- Tracks user interactions, such as posts, comments, upvotes, and settings changes.  
+- Captures crash reports and performance issues, including out-of-memory errors and force closes.  
+- Sends custom events to Firebase Analytics.  
+- Uses Firestore Triggers (Cloud Functions) to stream data to BigQuery in real-time.  
+
+#### 2. Data Storage  
+##### Technologies:  
+- Firebase Firestore  
+
+##### Process:  
+- Firebase Firestore stores real-time data related to user engagement and interactions.    
+
+#### 3. Data Processing  
+##### Technologies:  
+- BigQuery  
+- Cloud Functions (ETL)  
+
+##### Process:  
+- Runs queries in BigQuery to extract insights, such as engagement trends, most popular tags, and system performance issues.  
+- Cloud Functions process and transform data, computing key metrics like engagement frequency, crash rates, and feature usage.  
+
+#### 4. Data Visualization & Monitoring  
+##### Technologies:  
+- Looker Studio  
+- Firebase Crashlytics  
+
+##### Process:  
+- Looker Studio dashboards display key engagement metrics and system performance data.  
+- Firebase Crashlytics monitors app crashes in real-time and provides insights into common failure points.  
+- Automatic reports help refine app performance and user experience.
+
+##### Dashboard contents
+
+- Top tag used in posts
+- Days since the user’s last interaction
+- Percentage of posts with media
+- Least used settings features
+- Number of usages of upvotes and comments
+- Crash frequency and most common error types
 
 ### Architectural design (AD)
 
-//TODO
+#### Flutter app architecture
+
+// TODO
 
 Implemented architectural patterns on the design
 > 1. Model, View, Viewmodel (MVVM)
 > 2. Application Service
-> 3. Factory
-> 4. Repository
-> 5. Provider
+> 3. Facade
+> 4. State
+> 5. Repository
+
+#### Swift app architecture
+
+// TODO
 
 ###  List of implemented features (IF)
 
