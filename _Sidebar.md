@@ -15,7 +15,6 @@
 > * [MS5](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS5)
 > * [MS6](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS6)
 > * [MS7](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS7)
-> * [MS8](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS8)
 
 ***
 [Sprint 3](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/Sprint-3)
