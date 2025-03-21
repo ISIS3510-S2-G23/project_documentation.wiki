@@ -73,7 +73,8 @@
 
 #### Flutter app architecture
 
-![Diagrama en blanco (2)](https://github.com/user-attachments/assets/a13fda54-2b72-48ff-9068-145d6ca73cbd)
+![Diagrama en blanco (3)](https://github.com/user-attachments/assets/ff538f80-0d1b-449a-af30-971a065c25c8)
+
 
 Implemented architectural patterns on the design
 1. Model, View, Viewmodel (MVVM)
