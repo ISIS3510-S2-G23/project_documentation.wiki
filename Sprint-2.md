@@ -73,14 +73,53 @@
 
 #### Flutter app architecture
 
-// TODO
+![Diagrama en blanco (2)](https://github.com/user-attachments/assets/a13fda54-2b72-48ff-9068-145d6ca73cbd)
 
 Implemented architectural patterns on the design
-> 1. Model, View, Viewmodel (MVVM)
-> 2. Application Service
-> 3. Facade
-> 4. State
-> 5. Repository
+1. Model, View, Viewmodel (MVVM)
+2. Application Service
+3. Facade
+4. State
+5. Repository
+
+> **MVVM (Model-View-ViewModel)**
+>
+> MVVM separates UI from business logic, improving testability and maintainability. ViewModels handle data and UI logic, while Views focus only on rendering.
+>
+> * Views: Walkthrough1, Walkthrough2, Walkthrough3, Login, Signup, SignupSuccess, Home, Notifications, Account, AddPosts.
+>
+> * ViewModels: HomeViewModel, UpvoteButtonViewModel, CommentsButtonViewModel, AddPostsViewModel, ChallengesViewModel, RewardsViewModel, NearMeViewModel.
+> * State Management: _HomeState, _UpvoteButtonState, _CommentsDialogState, _AddPostsState, _ChallengesState, _RewardsState, _NearMeState.
+> * Repositories (Model Layer): PostsRepository, ChallengesRepository.
+
+> **Application Service**
+>
+> Encapsulates Firebase authentication logic, providing a single entry point for authentication-related operations. This ensures reusability and consistency.
+>
+> AuthService: Handles signup, login, signout, googleSignin.
+> Centralization: Authentication logic is not scattered across ViewModels.
+
+> **Facade Pattern**
+> 
+> Simplifies complex subsystems by providing a unified interface, making navigation and state management more maintainable.
+>
+> IndexScreen: Manages navigation and state for the bottom navigation bar.
+> Points (Facade for Recycling Points Tabs): Combines NearMe, Challenges, and Rewards under a single view.
+
+> **State Pattern**
+> 
+> Manages UI state effectively, ensuring smooth updates without unnecessary rebuilds.
+>
+> All UI-related states are handled using _State subclasses (e.g., _HomeState, _UpvoteButtonState).
+> Decouples UI from ViewModels, allowing efficient state transitions.
+
+> **Repository Pattern**
+> 
+> Abstracts data access logic, preventing direct database calls in ViewModels. This improves testability and modularity.
+>
+> PostsRepository: Handles Firebase Firestore interactions for posts.
+> ChallengesRepository: Manages challenge-related data in Firestore.
+> Prevents direct dependencies on Firebase from ViewModels.
 
 #### Swift app architecture
 
