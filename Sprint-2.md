@@ -136,4 +136,4 @@ Considering that both popups have different purposes within the app but are crea
 
 ### Ethics video
 
-//TODO
+* [Link to video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_mercado_uniandes_edu_co/EbNXznI9UWpCivImnjFSzYoBPemPuPVHa39vrU_RO2Pucg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=OODbjM)
