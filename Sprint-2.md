@@ -84,7 +84,44 @@ Implemented architectural patterns on the design
 
 #### Swift app architecture
 
-// TODO
+> 1. Model, View, ViewModel (MVVM)
+![MVVM Pattern](https://github.com/user-attachments/assets/4daed641-3c08-43e0-b757-8d3a02827b66)
+
+
+In our implementation we decided to use a MVVM architecture in order to differentiate the layers of our app and their respective responsibilities. As the diagram shows, we have a main PointsView that contains 3 sub layers: Near Me, Challenges, and Rewards. The outer layer Points has the greater structure that organizes the information presented by the sub-layers depending on user usage. These sub-views are designed to present specific information about features or elements of the app. Near Me presents a map, which is managed and updated based on MapViewModel. Challenges presents a series of ChallengeCardViews, which contain information about one specific challenge, additionally it has the capability of displaying PopUps with even more challenge related detail. Similarly, Rewards presents a series of RewardCarViews, which contain information about one specific reward, and has the capability of displaying popups for more detail. 
+
+Finally there are 2 ViewModels. First, MapViewModel contains the code necessary for updating and processing geographic information displayed in its respective view. Second, ChallengesViewModel contains all the code necessary for supplying ChallengesView and RewardsView the challenges they display. Also, this ViewModel is connected to RegisterVisitPopUpView because the latter invokes a business function depending on user usage. 
+
+
+> 2. Facade
+![Facade](https://github.com/user-attachments/assets/6eb3773a-47cd-464d-9495-b77a8a14de9e)
+
+
+In our application, we implement the Facade pattern in the ChallengesViewModel. As the diagram shows, the Points View is connected (through a series of views hidden in order to simplify the diagram) to the View Model. The former works as a Facade for multiple business or system responsibilities. Given the scope of the sprint, the view model is responsible of retrieving data from the database, updating records in the database, and constructing the TO used across multiple views. Considering the range of systems and processes the ViewModel handles, it could be considered a Facade
+> 3. Repository
+![Repository](https://github.com/user-attachments/assets/8938b8a9-0b7f-4451-9525-0713fa624ecc)
+
+
+Continuing one of the key functions of out Facade, it is responsible for consolidating different data objects stored in the database into a single TO using throughout the app. There are 2 data objects in the database related to challenges: User-Challenge (which represent the progress status of a specific pair of user and challenge) and Challenge (which represents the basic information of challenges). Considering that the Transfer Object used in the implemented features is a Challenge object that has both basic and user-specific information, it is essential the creation of it based on data stored in the database. And in our app that is one the responsibilities of the Challenges View Model. The VM first fetches all User-Challenge records for the user currently using the app, then it fetches all Challenge records and iteratively creates the Challenge Object (our TO) pertaining to a single user. Hence, the View Model implements the repository pattern. 
+
+> 4. VO/DTO/TO
+![TO](https://github.com/user-attachments/assets/dcc4da04-e479-47cb-9d46-52a3ee3342c3)
+
+
+As mentioned in the previous pattern, in our implementation we use the VO/DTO/TO pattern by using one single Transfer Object that contains key information and exposes no business logic. As shown in the diagram, ChallengesViewModel publishes an array of Challenge Objects for ChallengeView and RewardView, who in turn display Challenge/Reward specific information through CardViews and PopUpViews. By doing these we standardize the data type used in different views and optimize communication between layers.  
+
+
+> 5. Strategy
+![Strategy](https://github.com/user-attachments/assets/83f6f19d-a0a5-4a9f-af3c-7d1e291fe9bd)
+
+
+This pattern is implemented in the creation of Challenge-related popups in ChallengesView. ChallengesView contains a series of challenges presented individually by ChallengeCardViews. Each CardView contains 2 buttons, one displays a ChallengePopUpView and the other displays a RegisterVisitPopUpView. The logic for the creation/display of each of these popup is the same. To better understand it we can look at ChallengePopUp as an example:
+
+- ChallengeView has a selectedChallenge state for the specific popup, with an initial value of nil. If that state has a value different of nil, a ChallengePopUp is created using the selected challenge to display its details.
+- Each CardView receives selectedChallenge using a Binding.
+- If the button associated with selectedChallenge is clicked, the state takes the value of the CardView. 
+
+Considering that both popups have different purposes within the app but are created using the same logic, we can say we are implementing the strategy pattern.
 
 ###  List of implemented features (IF)
 
