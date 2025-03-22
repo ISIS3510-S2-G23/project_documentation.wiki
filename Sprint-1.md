@@ -75,7 +75,7 @@ The solution is a mobile application that acts as a social network for environme
 |------|----------|---------|
 | 1    | What is the most common reason for app terminations (e.g., force closes, out-of-memory errors)? | As a development team, this helps us determine where we should focus our efforts to improve app performance |
 | 1    | How long does the app take to launch? | This information allows us to monitor app performance and stability to detect potential bugs. |
-| 2    | What percentage of the content uploaded is actually categorized by users? | This can indicate if the categorization system used in the app is appealing to the users |
+| 2    | What is the user's progress in a specific challenge? | It allows users to track their progress in specific challenges, ideally motivating them to increase their usage of the app. Additionally, it helps us identify different challenges with particularly high or low participation |
 | 2    | How many days have passed since the last post interaction (post/comment) by the user? | It allows both the users and the development team to understand variance in engagement. For the business, it helps identify which users have had a decline in engagement. For users, it incentivizes them to participate again  |
 | 2    | Where are the least viewed recycling points located? | If we know which locations are visited or viewed the least we can investigate if it is a matter of visibility, description, or physical location, and we can invest resources so that they become more attractive to users. From the user's perspective it can incentivize them to explore new locations  |
 | 2 | What are the top 3 most popular tags among users? | If we know that they are important tags, we can invest more resources in increasing their visualization. The most important tags indicate to third parties what types of products users may be interested in |
@@ -90,7 +90,8 @@ The solution is a mobile application that acts as a social network for environme
 
 ### VD map
 
-![VD_map drawio](https://github.com/user-attachments/assets/98526999-4f91-43d4-9532-6c59188a05de)
+![VD_map drawio](https://github.com/user-attachments/assets/e248c14f-7567-45da-92b6-db69a1afc6fd)
+
 
 > _User DB_ stores user metadata associated with user usage of the app
 
