@@ -2,11 +2,6 @@
 
 ## Eventual connectivity strategies
 
-Design solutions with eventual connectivity strategies and argue
-your choices. You must describe which eventual connectivity scenarios are you
-going to manage. Moreover, you should describe your eventual connectivity
-scenarios and show how the app behaves on them
-
 | Id | Functionality | Event description | System response | Possible antipatterns | Caching + Retrieving strategy | Storage Type | Stored data type |
 | --- | --- | --- | --- | --- | --- | --- | ---|
 | 1 | Upload posts | a | a | a | 3 | 3.b [flutter], 2.c [iOS] | Strings |
