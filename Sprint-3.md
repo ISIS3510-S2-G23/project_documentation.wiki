@@ -10,7 +10,7 @@ scenarios and show how the app behaves on them
 | Id | Functionality | Event description | System response | Possible antipatterns | Caching + Retrieving strategy | Storage Type | Stored data type |
 | --- | --- | --- | --- | --- | --- | --- | ---|
 | 1 | Upload posts | a | a | a | 3 | 3.b [flutter], 2.c [iOS] | Strings |
-| 2 | Home/posts page | a | a | a | 1 | 3.b [flutter], 2.c [iOS] | JSON |
+| 2 | Home/posts page | a | a | a | 1 | 3.a [flutter], 2.c [iOS] | JSON |
 | 3 | Rewards page | a | a | a | 1 | 3.b [flutter], 2.c [iOS] | JSON |
 | 4 | Object recognition for validating challenges | a | a | a | 2, 6 | TODO | |
 | 5 | Login/Signup | | a | a | a | 1 | 1.a [flutter] 2.a [iOS] | Strings |
