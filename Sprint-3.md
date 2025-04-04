@@ -7,9 +7,14 @@ your choices. You must describe which eventual connectivity scenarios are you
 going to manage. Moreover, you should describe your eventual connectivity
 scenarios and show how the app behaves on them
 
-| Id | Event description | System response | Possible antipatterns | Caching + Retrieving strategy | Storage Type | Stored data type |
-| --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | |
+| Id | Functionality | Event description | System response | Possible antipatterns | Caching + Retrieving strategy | Storage Type | Stored data type |
+| --- | --- | --- | --- | --- | --- | --- | ---|
+| 1 | Upload posts | a | a | a | 3 | 3.b [flutter], 2.c [iOS] | Strings |
+| 2 | Home/posts page | a | a | a | 1 | 3.b [flutter], 2.c [iOS] | JSON |
+| 3 | Rewards page | a | a | a | 1 | 3.b [flutter], 2.c [iOS] | JSON |
+| 4 | Object recognition for validating challenges | a | a | a | 2, 6 | TODO | |
+| 5 | Login/Signup | | a | a | a | 1 | 1.a [flutter] 2.a [iOS] | Strings |
+| 6 | Points near me using Google Maps services | a | a | a | 5 | 3.b [flutter], 2.c [iOS] | JSON |
 
 ## Business Questions
 
@@ -32,17 +37,6 @@ scenarios and show how the app behaves on them
 ### Flutter
 
 ### Swift
-
-##  Eventual connectivity strategy in functionalities
-
-| Implemented feature | Strategy | Description |
-| --- | --- | --- |
-| Adding photos from camera on posts |  |  |
-| Home/posts page |  |  |
-| Suggestions based on user's location |  |  |
-| Object recognition for validating challenges |  |  |
-| Login/Signup | allows users authentication |  |
-| Points near me using Google Maps services |  |  |
 
 ## Caching strategy
 
