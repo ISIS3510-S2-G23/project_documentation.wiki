@@ -65,15 +65,15 @@ To implement a “Network First, then Cache” strategy using Hive in Ecosphere,
 
 1. Try Fetching Data from the Network First: When the app needs to display posts, it should first attempt to fetch them from the network. If the fetch is successful, the app should immediately update the UI with the fresh data and also store that data locally using Hive under the key 'posts'.
 
-![image](https://github.com/user-attachments/assets/6a2c0a7d-2652-45c0-9685-fb493b0a30bd)
+> ![image](https://github.com/user-attachments/assets/6a2c0a7d-2652-45c0-9685-fb493b0a30bd)
 
 2. Store the Data in Hive for Future Use: Once the posts have been successfully fetched from the network, they are saved locally in a Hive box called 'posts'. This will serve as the fallback in case of no internet connection in the future.
 
-![image](https://github.com/user-attachments/assets/8a20886d-9a13-4956-8994-ecad4cd5521b)
+> ![image](https://github.com/user-attachments/assets/8a20886d-9a13-4956-8994-ecad4cd5521b)
 
 3. If the Network Fails, Load from Local Storage: If the app is offline or the network fetch fails , the app should open the 'posts' Hive box and retrieve the data stored previously. This allows the UI to still display content, even when the user is offline.
 
-![image](https://github.com/user-attachments/assets/b291bea9-9142-4d4d-a564-4fd953c935d3)
+> ![image](https://github.com/user-attachments/assets/b291bea9-9142-4d4d-a564-4fd953c935d3)
 
 ### Swift
 
