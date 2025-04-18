@@ -5,11 +5,11 @@
 | Id | Functionality | Event description | System response | Possible antipatterns | Caching + Retrieving strategy | Storage Type | Stored data type |
 | --- | --- | --- | --- | --- | --- | --- | ---|
 | 1 | Upload posts | a | a | a | 3 | 3.b [flutter], 2.c [iOS] | Strings |
-| 2 | Home/posts page | When entered in home page there is no available internet connection | App looks for data in Hive Local Storage to retrieve posts saved in the box called 'posts' and show the most recent saved content | 4 | 1 | 3.a [flutter], 2.c [iOS] | JSON |
-| 3 | Rewards page | a | a | a | 1 | 3.b [flutter], 2.c [iOS] | JSON |
+| 2 | Home/posts page | When entered in home page there is no available internet connection | App looks for data in Hive Local Storage to retrieve posts saved in the box called 'posts' and show the most recent saved content | 4 | 3, 4 | 3.a [flutter], 2.c [iOS] | JSON |
+| 3 | Rewards page | a | a | a | 3 | 3.b [flutter], 2.c [iOS] | JSON |
 | 4 | Object recognition for validating challenges | a | a | a | 2, 6 | TODO | |
-| 5 | Login | User is trying to log in without a connection | User should be able to login with the last email used, it will be stored in cache | 8 | 1 | 1.a [flutter] 2.a [iOS] | Strings |
-| 6 | Points near me using Google Maps services | a | a | a | 5 | 3.b [flutter], 2.c [iOS] | JSON |
+| 5 | Login | User is trying to log in without a connection | User should be able to login with the last email used, it will be stored in cache | 8 | 3 | 1.a [flutter] 2.a [iOS] | Strings |
+| 6 | Points near me using Google Maps services | a | a | a | 2, 6 | 3.b [flutter], 2.c [iOS] | JSON |
 
 ## Business Questions
 
