@@ -81,6 +81,139 @@ To implement a “Network First, then Cache” strategy using Hive in Ecosphere,
 
 ### Flutter
 
+## Caching strategy
+
+### Flutter
+
+To guarantee users always see fresh content when online and can browse at least 10 posts when offline, we implemented a **“Network First, then Cache”** strategy using **SharedPreferences**. Below is a step-by-step breakdown with code snippets taken directly from **`Home.dart`**.
+
+---
+
+#### 1. Prepare data for JSON
+
+Firestore returns types like `Timestamp` that aren’t JSON‑friendly. We recursively convert any `Timestamp` (and nested structures) into primitive values:
+
+```dart
+/// Convert any non‑JSON‑friendly value (e.g. Timestamp)
+/// into a serializable format.
+Map<String, dynamic> _sanitize(Map<String, dynamic> raw) {
+  final out = <String, dynamic>{};
+  raw.forEach((k, v) {
+    if (v is Timestamp) {
+      out[k] = v.millisecondsSinceEpoch;
+    } else if (v is Map) {
+      out[k] = _sanitize(v.cast<String, dynamic>());
+    } else if (v is List) {
+      out[k] = v
+          .map((e) => e is Map
+              ? _sanitize(e.cast<String, dynamic>())
+              : e)
+          .toList();
+    } else {
+      out[k] = v;
+    }
+  });
+  return out;
+}
+```
+
+---
+
+#### 2. Write the cache after each successful fetch
+
+Once we receive data from Firestore, we take the first 10 posts, sanitize them, and store them in SharedPreferences:
+
+```dart
+Future<void> _cachePosts(List<Map<String, dynamic>> posts) async {
+  final prefs = await SharedPreferences.getInstance();
+  final sanitized = posts.take(10).map(_sanitize).toList();
+  await prefs.setString('cached_posts', jsonEncode(sanitized));
+  if (kDebugMode) {
+    print(' cache updated (${sanitized.length} items)');
+  }
+}
+```
+
+---
+
+#### 3. Read the cache in offline mode
+
+When there’s no connectivity, we load the JSON string from SharedPreferences and decode it back into a list of maps:
+
+```dart
+Future<List<Map<String, dynamic>>> _getCachedPosts() async {
+  final prefs = await SharedPreferences.getInstance();
+  final raw = prefs.getString('cached_posts');
+  return raw == null
+      ? []
+      : List<Map<String, dynamic>>.from(jsonDecode(raw));
+}
+```
+
+---
+
+#### 4. Choose between Firestore or cache when rendering
+
+In the `build` method, we use a single `FutureBuilder` to check connectivity. If **offline**, we load from cache; if **online**, we listen to Firestore and then call `_cachePosts`:
+
+```dart
+Expanded(
+  child: FutureBuilder<ConnectivityResult>(
+    future: Connectivity().checkConnectivity(),
+    builder: (context, connSnap) {
+      if (!connSnap.hasData) {
+        return const Center(child: CircularProgressIndicator());
+      }
+      final offline = connSnap.data == ConnectivityResult.none;
+
+      // OFFLINE → LOAD CACHE
+      if (offline) {
+        return FutureBuilder<List<Map<String, dynamic>>>(
+          future: _getCachedPosts(),
+          builder: (context, cacheSnap) {
+            if (!cacheSnap.hasData) {
+              return const Center(child: CircularProgressIndicator());
+            }
+            final cached = cacheSnap.data!;
+            if (cached.isEmpty) {
+              return const Center(child: Text('No cached posts available'));
+            }
+            final filtered = _applySearchFilter(cached);
+            return _buildPostsList(filtered);
+          },
+        );
+      }
+
+      // ONLINE → FIRESTORE + UPDATE CACHE
+      return StreamBuilder<QuerySnapshot>(
+        stream: postsStream,
+        builder: (context, snap) {
+          if (!snap.hasData) {
+            return const Center(child: CircularProgressIndicator());
+          }
+          final dataMaps = snap.data!.docs.map((d) {
+            final m = d.data() as Map<String, dynamic>;
+            m['id'] = d.id;
+            return m;
+          }).toList();
+
+          _cachePosts(dataMaps); // update cache
+          final filtered = _applySearchFilter(dataMaps);
+          return _buildPostsList(filtered);
+        },
+      );
+    },
+  ),
+),
+```
+
+---
+
+> **Strategy summary**  
+> 1. **Network First**: on Home load, attempt to fetch from Firestore.  
+> 2. **Write‑through Cache**: store the latest 10 posts locally in SharedPreferences.  
+> 3. **Offline Fallback**: when offline, load posts from the local cache.
+
 ### Swift
 
 ## Ethics video
