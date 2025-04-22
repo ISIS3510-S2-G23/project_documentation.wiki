@@ -81,10 +81,6 @@ To implement a “Network First, then Cache” strategy using Hive in Ecosphere,
 
 ### Flutter
 
-## Caching strategy
-
-### Flutter
-
 To guarantee users always see fresh content when online and can browse at least 10 posts when offline, we implemented a **“Network First, then Cache”** strategy using **SharedPreferences**. Below is a step-by-step breakdown with code snippets taken directly from **`Home.dart`**.
 
 ---
