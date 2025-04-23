@@ -31,13 +31,13 @@
 | 2 | 1 | How long does it take for the app to launch? | As a development team, this helps us measure the app's performance to try and enhance it. | Pre requisite | Logs |
 | 3 | 2 | What is the user's progress in a specific challenge? | It allows users to track their progress in specific challenges, ideally motivating them to increase their usage of the app. Additionally, it helps us identify different challenges with particularly high or low participation | Pre requisite | Logs |
 | 4 | 3 | Which screens are most viewed by users within the app? | This provides insights on user preferences to refine the app's layout and promote popular content effectively | Pre requisite | Logs |
-| 5 | 3 | What percentage of the uploaded content is categorized by the user?  | If people are not categorizing the content it could be an indicator that we need to remove the feature | Pre requisite | Logs |
+| 5 | 3 | What percentage of the uploaded content is categorized by the user?  | If people are not categorizing the content it could be an indicator that we need to remove the feature | Pre requisite | Database / PowerBI |
 | 6 V1 | 3 | How long does it take for a person to complete the challenges? | As developers it helps us understand the use of the "challenges" functionality and modify the quantity or content of these | Natalia | Crear campo de fecha de publicacion en challenges |
-| 6 V2 | 3 | How many posts include media (video, images)? | This helps determine whether users actively engage with multimedia or if we should limit media upload options | Natalia | en PowerBI |
+| 6 V2 | 3 | How many posts include media (video, images)? | This helps determine whether users actively engage with multimedia or if we should limit media upload options | Natalia | Database / PowerBI |
 | 7 | 4 | How many users have used the platform over the last 30 days? | This can help us show our potential investors that our platform has a certain number of users and that our audience is growing | Paulina | logs|
-| 8 | 4 | What is the mean interaction time per view | Advertacers would be interested in knowing which views have the most engament, therefore this information could be sold  | Juan Sebastian | logs | 
+| 8 | 4 | What is the mean interaction time per view | Advertisers would be interested in knowing which views have the most engament, therefore this information could be sold  | Juan Sebastian | logs | 
 | 9 | 4 | What percentage of challenges that are in partnership with a brand are being completed? | This could be valuable information to possible partnerships to show the effectiveness of an alliance with us | Santiago | crear campo IsBranded en challenges y en power BI |
-| 10 | 5 | Which category has the most accumulated upvotes? | This is a type 5 question because it combines user experience and analytics. It improves user experience by identifying the most interacted-with category, and it aids analytics by revealing optimal ad placement opportunities in those high-engagement areas. | Camilo | Power BI |
+| 10 | 5 | Which category has the most accumulated upvotes? | This is a type 5 question because it combines user experience and analytics. It improves user experience by identifying the most interacted-with category, and it aids analytics by revealing optimal ad placement opportunities in those high-engagement areas. | Camilo | Database / Power BI |
 
 
 ## Multi-threading/concurrency strategy
