@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | 1 | What is the most common reason for app terminations (e.g., force closes, out-of-memory errors)? | As a development team, this helps us determine where we should focus our efforts to improve app performance |
 | 1 | How long does it take for the app to launch? | As a development team, this helps us measure the app's performance to try and enhance it. |
-| 2 | What is the median interaction time from the user with the app? | A comparison month by month would give us and insight on the performance of the engagement strategies to adjust them and make the experience of the user on the app better |
+| 2 | What is the mean interaction time from the user with the app? | A comparison month by month would give us and insight on the performance of the engagement strategies to adjust them and make the experience of the user on the app better |
 | 3 | Which screens are most viewed by users within the app? | This provides insights on user preferences to refine the app's layout and promote popular content effectively |
 | 3 | What percentage of the uploaded content is categorized by the user?  | If people are not categorizing the content it could be an indicator that we need to remove the feature |
 | 3 | How long does it take for a person to complete the challenges? | As developers it helps us understand the use of the "challenges" functionality and modify the quantity or content of these |
