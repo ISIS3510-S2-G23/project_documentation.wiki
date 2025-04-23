@@ -32,6 +32,101 @@
 
 ### Swift
 
+#### Asynchronously loading map locations when the user enters the app. 
+
+To implement this, we used the async execution strategy as following:
+
+1. On the MapViewModel we declare a locationsLoaded, which determines if the map locations have been loaded or not. This will be useful in later steps. 
+
+```swift
+@Published var locations: [MKPointAnnotation] = []
+@Published var locationsLoaded: Bool = false
+```
+
+2. On the MainTabBar, which is the first view the user encounters once logged in, we call the fetchLocations() function from the MapViewModel (an async function). In this case we use Task in order to create an async execution from within a sync context. 
+
+```swift
+.onAppear {
+            //Create the async task of fetching map locations
+            Task {
+                print("SENT ASYNC LOCATION FETCHING")
+                await mapViewModel.fetchLocations()
+            }
+        }
+```
+
+3. On the MapViewModel, the fetchLocations() async function is in charge of pulling the location data from the database and loading it into the map. Once it finishes processing the information, it updates the locationsLoaded. 
+
+```swift
+// Async function to fetch locations from Firestore
+func fetchLocations() async {
+        
+    print("STARTED FETCHING LOCATIONS")
+    let db = Firestore.firestore()
+        
+    do {
+        let snapshot = try await db.collection("locations").getDocuments()
+        if snapshot.isEmpty {
+            print("No locations found")
+            return
+        }
+            
+        // Clear the previous annotations
+        self.mapView.removeAnnotations(self.mapView.annotations)
+            
+        for document in snapshot.documents {
+            let data = document.data()
+                
+            if let name = data["name"] as? String,
+               let geoPoint = data["location"] as? GeoPoint {
+                    
+                let latitude = geoPoint.latitude
+                let longitude = geoPoint.longitude
+                    
+                let annotation = MKPointAnnotation()
+                annotation.coordinate = CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
+                annotation.title = name
+                annotation.subtitle = "Recycle Point"
+                    
+                // Add annotation to mapView
+                DispatchQueue.main.async {
+                    self.mapView.addAnnotation(annotation)
+                    self.locations.append(annotation)
+                    print("FETCHED \(annotation)")
+                }
+            }
+        }
+            
+        // Set locations loaded flag to true
+        DispatchQueue.main.async {
+            self.locationsLoaded = true
+            print("FINISHED FETCHING LOCATIONS")
+        }
+    } catch {
+        print("Error fetching locations: \(error)")
+    }
+}
+```
+
+4. To ensure that locations are not constantly fetched, in the viewDidLoad() method of the MapViewModel, we include an if statement to verify the fact that locations are already fetched. If they are (which should be the case most of the times), the locations are painted in the map. 
+
+```swift
+// Fetch locations asynchronously if not already loaded
+if !locationsLoaded {
+   Task {
+        await fetchLocations()
+    }
+}
+else {
+    paintLocations()
+}
+```
+
+One way to verify that this async execution works is through terminal messages. Once logged in, the following information should appear before entering PointsView (which contains the map). 
+
+<img width="329" alt="Screenshot 2025-04-22 at 7 21 51 PM" src="https://github.com/user-attachments/assets/77ea257d-0e79-4c9d-a44a-512b039609cb" />
+
+
 ## Strategy for managing local storage
 
 ### Flutter 
