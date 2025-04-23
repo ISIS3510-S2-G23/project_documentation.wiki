@@ -6,10 +6,9 @@
 | --- | --- | --- | --- | --- | --- | --- | ---|
 | 1 | Upload posts | When uploading posts the phone has no signal | Information should be queued for being sent when signal is available again | 8, 9 | 3 | 3.b [flutter], 2.c [iOS] | Strings |
 | 2 | Home/posts page | When entered in home page there is no available internet connection | App looks for data in Hive Local Storage to retrieve posts saved in the box called 'posts' and show the most recent saved content | 4 | 3, 4 | 3.a [flutter], 2.c [iOS] | JSON |
-| 3 | Rewards page | a | a | a | 3 | 3.b [flutter], 2.c [iOS] | JSON |
-| 4 | Object recognition for validating challenges | user tries to use object recignition for validating a challenge | since API needs available connection, the button should be inactive and when pressed show a toast that mentions that there is not network available, please try again when connected | 3, 4 | 2, 6 | --- | --- |
-| 5 | Login | User is trying to log in without a connection | User should be able to login with the last email used, it will be stored in cache | 8 | 3 | 1.a [flutter] 2.a [iOS] | Strings |
-| 6 | Points near me using Google Maps services | user tries to find recycling points near the user whithout signal | since API needs available connection, the button should be inactive and when pressed show a toast that mentions that there is not network available, please try again when connected | 3, 4 | 2, 6 | --- | --- |
+| 3 | Object recognition for validating challenges | user tries to use object recignition for validating a challenge | since API needs available connection, the button should be inactive and when pressed show a toast that mentions that there is not network available, please try again when connected | 3, 4 | 2, 6 | --- | --- |
+| 4 | Login | User is trying to log in without a connection | User should be able to login with the last email used, it will be stored in cache | 8 | 3 | 1.a [flutter] 2.a [iOS] | Strings |
+| 5 | Points near me using Google Maps services | user tries to find recycling points near the user whithout signal | since API needs available connection, the button should be inactive and when pressed show a toast that mentions that there is not network available, please try again when connected | 3, 4 | 2, 6 | --- | --- |
 
 ## Business Questions
 
