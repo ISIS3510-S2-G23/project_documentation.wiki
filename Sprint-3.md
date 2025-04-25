@@ -45,7 +45,7 @@
 
 #### Asynchronously loading map markers when the user enters the app. 
 
-To improve user experience and performance, we implemented an asynchronous loading strategy using multithreading in Flutter. This allows the map markers to be loaded in the background without blocking the user interface, so users can start using the app immediately while data is being fetched. We followed these steps:
+To improve user experience and performance, we implemented an asynchronous loading strategy using multithreading where we are focusing on the near-me feature. This allows the map markers to be loaded in the background without blocking the user interface, so users can start using the app immediately while data is being fetched. We followed these steps:
 
 1. In the MapViewModel, we define a list of markers and a _loaded flag
 
