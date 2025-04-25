@@ -32,8 +32,7 @@
 | 3 | 2 | What is the user's progress in a specific challenge? | It allows users to track their progress in specific challenges, ideally motivating them to increase their usage of the app. Additionally, it helps us identify different challenges with particularly high or low participation | Pre requisite | Logs |
 | 4 | 3 | Which screens are most viewed by users within the app? | This provides insights on user preferences to refine the app's layout and promote popular content effectively | Pre requisite | Logs |
 | 5 | 3 | What percentage of the uploaded content is categorized by the user?  | If people are not categorizing the content it could be an indicator that we need to remove the feature | Pre requisite | Database / PowerBI |
-| 6 V1 | 3 | How long does it take for a person to complete the challenges? | As developers it helps us understand the use of the "challenges" functionality and modify the quantity or content of these | Natalia | Crear campo de fecha de publicacion en challenges |
-| 6 V2 | 3 | How many posts include media (video, images)? | This helps determine whether users actively engage with multimedia or if we should limit media upload options | Natalia | Database / PowerBI |
+| 6 | 3 | How many posts include media (video, images)? | This helps determine whether users actively engage with multimedia or if we should limit media upload options | Natalia | Database / PowerBI |
 | 7 | 4 | How many users have used the platform over the last 30 days? | This can help us show our potential investors that our platform has a certain number of users and that our audience is growing | Paulina | logs|
 | 8 | 4 | What is the mean interaction time per view | Advertisers would be interested in knowing which views have the most engament, therefore this information could be sold  | Juan Sebastian | logs | 
 | 9 | 4 | What percentage of challenges that are in partnership with a brand are being completed? | This could be valuable information to possible partnerships to show the effectiveness of an alliance with us | Santiago | crear campo IsBranded en challenges y en power BI |
@@ -43,6 +42,113 @@
 ## Multi-threading/concurrency strategy
 
 ### Flutter
+
+#### Asynchronously loading map markers when the user enters the app. 
+
+To improve performance and user experience, especially on slower connections or during app startup, we used asynchronous multithreading to fetch map markers from Firebase Firestore without blocking the main UI thread. Here's how the implementation works:
+
+1. On the MapViewModel, we declare a _loaded flag and a list of markers.
+
+This determines if the map markers have been loaded already and prevents unnecessary Firebase queries
+
+```dart
+class MapViewModel extends ChangeNotifier {
+  final LocationService _locationService = LocationService();
+
+  List<Marker> _markers = [];
+  bool _loaded = false;
+
+  List<Marker> get markers => _markers;
+  bool get isLoaded => _loaded;
+
+  Future<void> loadMarkers() async {
+    if (_loaded) return;
+
+    _markers = await _locationService.fetchMapMarkers();
+    _loaded = true;
+    notifyListeners();
+  }
+}
+```
+
+2. On the Points screen, which is the first view once the user navigates to the Points tab, we wrap the NearMe widget with a ChangeNotifierProvider.
+
+This gives the NearMe screen access to the MapViewModel.
+
+```dart
+TabBarView(
+  controller: _tabController,
+  children: [
+    ChangeNotifierProvider(
+      create: (_) => MapViewModel(),
+      child: NearMe(),
+    ),
+    Challenges(tabController: _tabController),
+    Rewards(tabController: _tabController),
+  ],
+);
+```
+
+3. On the NearMe widget, we use Future.microtask() inside initState to trigger the async marker loading after the widget is mounted.
+
+This avoids context-related errors and runs without blocking the UI.
+
+```dart
+@override
+  void initState() {
+    super.initState();
+    _getCurrentLocation();
+    //_fetchRecyclingCenters();
+    Future.microtask(() {
+      final viewModel = context.read<MapViewModel>();
+      viewModel.loadMarkers().then((_) {
+        print("✅ TEST: Se cargaron ${viewModel.markers.length} marcadores:");
+        for (var m in viewModel.markers) {
+          print(
+              "- ${m.markerId.value} | ${m.position.latitude}, ${m.position.longitude}");
+        }
+      }).catchError((e) {
+        print("❌ Error en NearMe ViewModel: $e");
+      });
+    });
+  }
+```
+
+4. In the build method of NearMe, we use context.watch<MapViewModel>() to access the updated markers.
+
+These markers will automatically appear on the map once loaded.
+
+```dart
+final mapViewModel = context.watch<MapViewModel>();
+
+    return Scaffold(
+      body: _currentPosition == null
+          ? const Center(child: CircularProgressIndicator())
+          : GoogleMap(
+              initialCameraPosition: CameraPosition(
+                target: _currentPosition!,
+                zoom: 14,
+              ),
+              onMapCreated: (controller) => _mapController = controller,
+              markers: {
+                Marker(
+                  markerId: const MarkerId("current_location"),
+                  position: _currentPosition!,
+                  icon: BitmapDescriptor.defaultMarkerWithHue(
+                      BitmapDescriptor.hueBlue),
+                  infoWindow: const InfoWindow(title: "Your Location"),
+                ),
+                ...mapViewModel.markers,
+              },
+            ),
+    );
+```
+
+5. One way to verify this async execution works is through console logs.
+
+In this case, the following messages confirm that markers are being loaded in the background while the app remains responsive:
+
+![image](https://github.com/user-attachments/assets/b286f297-74a2-4b20-b0ff-3c1609666a51)
 
 ### Swift
 
