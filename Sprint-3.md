@@ -353,5 +353,5 @@ Expanded(
 
 ## Ethics video
 
-* [Link to video]()
+* [Link to video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_mercado_uniandes_edu_co/EUMim5tmZQtKuqMQ_S4aDboBPlQDHs_zljVeG_NKdVzS1g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=yuHPai)
 
