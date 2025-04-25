@@ -45,11 +45,11 @@
 
 #### Asynchronously loading map markers when the user enters the app. 
 
-To improve performance and user experience, especially on slower connections or during app startup, we used asynchronous multithreading to fetch map markers from Firebase Firestore without blocking the main UI thread. Here's how the implementation works:
+To improve user experience and performance, we implemented an asynchronous loading strategy using multithreading in Flutter. This allows the map markers to be loaded in the background without blocking the user interface, so users can start using the app immediately while data is being fetched. We followed these steps:
 
-1. On the MapViewModel, we declare a _loaded flag and a list of markers.
+1. In the MapViewModel, we define a list of markers and a _loaded flag
 
-This determines if the map markers have been loaded already and prevents unnecessary Firebase queries
+The MapViewModel is in charge of fetching and storing the recycling locations (map markers). We use a boolean _loaded flag to make sure the data is only fetched once, even if the user visits the map multiple times.
 
 ```dart
 class MapViewModel extends ChangeNotifier {
@@ -71,9 +71,11 @@ class MapViewModel extends ChangeNotifier {
 }
 ```
 
-2. On the Points screen, which is the first view once the user navigates to the Points tab, we wrap the NearMe widget with a ChangeNotifierProvider.
+This loadMarkers() function runs asynchronously and pulls the marker data from Firestore only if it hasn't been loaded yet.
 
-This gives the NearMe screen access to the MapViewModel.
+2. In the Points screen, we inject the MapViewModel using ChangeNotifierProvider
+
+To give access to the MapViewModel in the NearMe tab, we wrap that widget in a ChangeNotifierProvider. 
 
 ```dart
 TabBarView(
@@ -89,9 +91,11 @@ TabBarView(
 );
 ```
 
-3. On the NearMe widget, we use Future.microtask() inside initState to trigger the async marker loading after the widget is mounted.
+This is important: without this step, the NearMe widget would not be able to access the ViewModel or the markers.
 
-This avoids context-related errors and runs without blocking the UI.
+3. In the NearMe widget, we trigger the loading of map markers in the background when the widget is initialized
+
+In the initState of NearMe, we use Future.microtask() to safely call loadMarkers() after the widget tree is built. This avoids context-related errors and ensures that the operation doesn’t block the main UI thread.
 
 ```dart
 @override
@@ -114,9 +118,11 @@ This avoids context-related errors and runs without blocking the UI.
   }
 ```
 
-4. In the build method of NearMe, we use context.watch<MapViewModel>() to access the updated markers.
+By doing this, the app remains smooth and interactive even if the internet is slow or if Firebase takes time to respond.
 
-These markers will automatically appear on the map once loaded.
+4. When the UI builds, the map displays both the user’s location and the markers from the ViewModel
+
+In the build method, we use context.watch<MapViewModel>() to reactively get the updated list of markers once they are loaded.
 
 ```dart
 final mapViewModel = context.watch<MapViewModel>();
@@ -144,9 +150,11 @@ final mapViewModel = context.watch<MapViewModel>();
     );
 ```
 
-5. One way to verify this async execution works is through console logs.
+The UI will automatically update when the markers are ready, thanks to Provider.
 
-In this case, the following messages confirm that markers are being loaded in the background while the app remains responsive:
+5. One way to verify that the background loading is working using the console
+
+Once the app loads the NearMe tab, the terminal will show the number of loaded markers and their coordinates, which helps you verify the async task:
 
 ![image](https://github.com/user-attachments/assets/b286f297-74a2-4b20-b0ff-3c1609666a51)
 
