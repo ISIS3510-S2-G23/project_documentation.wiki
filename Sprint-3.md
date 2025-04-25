@@ -298,6 +298,111 @@ To implement a “Network First, then Cache” strategy using Hive in Ecosphere,
 
 > ![image](https://github.com/user-attachments/assets/b291bea9-9142-4d4d-a564-4fd953c935d3)
 
+#### Local Storage **with SQLite** for recent posts *(“Network-first → Cache”)*  
+
+We transitioned from using `SharedPreferences` to a structured SQLite database to efficiently handle offline caching of recent posts. With SQLite, the app reliably caches up to 15 posts locally, enhancing offline usability and data consistency.
+
+Here's the updated flow with SQLite:
+
+```
+┌────────────────────┐
+│  Firestore stream  │   (with Internet)
+└─────────┬──────────┘
+          │               _cachePosts(posts)
+          ▼
+┌────────────────────┐
+│  PostsRepository   │─────► SQLite DB ◄─────╮
+└─────────┬──────────┘                       │
+          │                                  │ (without Internet)
+          ▼                                  │
+ Stream<List<PostModel>>                     │
+          │                                  │
+          ▼                                  │
+┌────────────────────┐                       │
+│      Home UI       │◄──────────────────────╯
+└────────────────────┘
+```
+
+**1. Create or update the database table**
+
+To store posts locally, we defined a structured SQLite table with relevant post attributes, enabling faster and structured data retrieval.
+
+```dart
+// post_database.dart  (onCreate method)
+await db.execute('''
+  CREATE TABLE posts(
+    id TEXT PRIMARY KEY,
+    title TEXT NOT NULL,
+    text TEXT NOT NULL,
+    user TEXT NOT NULL,
+    asset TEXT,
+    upvotes INTEGER NOT NULL,
+    upvotedBy TEXT,
+    tags TEXT,
+    comments TEXT
+  )
+''');
+```
+
+**2. Write-through caching after each Firestore retrieval**
+
+When posts are fetched successfully from Firestore, they're immediately saved to SQLite using transactional inserts, guaranteeing data consistency even if errors occur during the insertion.
+
+```dart
+// posts_repository.dart (_cachePosts method)
+final topPosts = posts.take(15).toList();  // limit to recent 15 posts
+await _database.savePosts(topPosts);       // Insert or update in SQLite
+```
+
+**3. Decide data source dynamically based on connectivity**
+
+The repository checks connectivity at runtime to determine whether to load data directly from Firestore or fall back to the local SQLite database.
+
+```dart
+// posts_repository.dart (getPosts method)
+final hasInternet = await Connectivity().checkConnectivity() != ConnectivityResult.none;
+
+if (hasInternet) {
+  // Online: Fetch from Firestore and update local SQLite cache
+  await for (final snap in postsStream) {
+    final posts = snap.docs.map((d) => PostModel.fromFirestore(d)).toList();
+    _cachePosts(posts); // cache fresh data locally
+    yield posts;
+  }
+} else {
+  // Offline: Load cached data from SQLite
+  yield (tag == null)
+      ? await _database.getPosts()
+      : await _database.getPostsByTag(tag);
+}
+```
+
+**4. Consuming the cached stream in UI layer**
+
+The UI remains clean and decoupled, receiving posts via a stream without any explicit database or caching logic. This ensures clear separation of concerns.
+
+```dart
+// home.dart (UI layer)
+StreamBuilder<List<PostModel>>(
+  stream: _postsRepository.getPosts(tag: _selectedChip),
+  builder: (_, snap) {
+    if (!snap.hasData) return CircularProgressIndicator();
+    final posts = _applySearchFilter(snap.data!);
+    return ListView.builder(
+      itemCount: posts.length,
+      itemBuilder: (_, i) => _postCard(posts[i]),
+    );
+  },
+);
+```
+
+**Why SQLite?**
+
+- **Structured Storage**: Faster querying and easy maintenance due to a well-defined schema.
+- **Transactional Integrity**: Ensures reliable insertions and updates, protecting against partial writes.
+- **Scalability**: Efficiently handles larger datasets compared to simpler key-value stores like SharedPreferences.
+
+
 ### Swift
 
 #### Local storage to add a post (mixed with EC)
