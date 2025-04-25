@@ -186,6 +186,36 @@ To implement a “Network First, then Cache” strategy using Hive in Ecosphere,
 
 ### Swift
 
+#### Local storage to add a post (mixed with EC)
+
+To allow users to post without an internet connection, posts are first stored securely on the device and automatically synchronized with Firebase/Cloudinary once connectivity is restored.
+
+**Details of the storage strategy:**
+
+1. Persistence: data persists indefinitely until synchronization succeeds.
+2. App-Specific Private: The data is accessible only to the app.
+3. Data consists of structured files (JSON) stored in an app sandbox.
+
+### How it works:
+
+When the user taps the Post button, the app checks network connectivity. If the device is offline, the app immediately stores the post data locally with the following structure:
+
+<img width="349" alt="image" src="https://github.com/user-attachments/assets/99c77dd7-7f35-4e41-b719-615eeae192a5" />
+
+This local storage is managed by the PostCacheManager. It generates a unique identifier (UUID) for each post, encodes the content, and saves it as a JSON file within a dedicated cache directory:
+
+<img width="476" alt="image" src="https://github.com/user-attachments/assets/bbd7a17d-f78f-4dd0-bae3-0687e7a41a9a" />
+<br>
+<img width="476" alt="image" src="https://github.com/user-attachments/assets/a595ac5b-7e7b-4f7f-9004-5ca3ec001af3" />
+
+To track these pending posts, the identifier is stored separately in an array within UserDefaults.
+<img width="461" alt="image" src="https://github.com/user-attachments/assets/3978278a-6f11-4fd9-89ca-a756baa09e92" />
+
+Once the internet connection is restored, the posts are synchronized from the queue. Finally, the queued posts are manually deleted.
+<br>
+<img width="348" alt="image" src="https://github.com/user-attachments/assets/99981c74-d34c-4339-b4ef-a150d0fc2c50" />
+
+
 ## Caching strategy
 
 ### Flutter
