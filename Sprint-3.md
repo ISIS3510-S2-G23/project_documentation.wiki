@@ -43,7 +43,7 @@
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
 | ---- | ---- | ----- | ----- |
 | Upload a post | Hive | NA |  |
-| View home/posts page | Hive | NA |  |
+| View home/posts page | Hive , SQLite | NA | SQLite (Network-first → Cache) + CachedNetworkImage (images) |
 | Object recognition for validating challenges | NA | NA |  |
 | Login | Shared Preferences | NA |  |
 | Points near me | NA | Task + Async execution |  |
@@ -326,9 +326,9 @@ To implement a “Network First, then Cache” strategy using Hive in Ecosphere,
 
 #### Local Storage **with SQLite** for recent posts *(“Network-first → Cache”)*  
 
-We transitioned from using `SharedPreferences` to a structured SQLite database to efficiently handle offline caching of recent posts. With SQLite, the app reliably caches up to 15 posts locally, enhancing offline usability and data consistency.
+We implemented a structured SQLite database to efficiently handle offline caching of recent posts. Using SQLite, the app reliably caches up to 15 recent posts locally, enhancing offline usability, data consistency, and query efficiency.
 
-Here's the updated flow with SQLite:
+Here's the detailed data flow using SQLite:
 
 ```
 ┌────────────────────┐
