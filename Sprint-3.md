@@ -1,15 +1,6 @@
 # Content
 
-###  List of features
-
-| Implemented feature | functionality specialization | Description |
-| --- | --- | --- |
-| Adding photos from camera on posts | uses a sensor in the phone | User can upload a photo taken by the phone's camera for uploading the image on the post |
-| Home/posts page | answers type 2 question | We can see the most popular tags among users, interactions with the UI demonstrating the general UX and how our users interact generally with the app |
-| Suggestions based on user's location | is context aware | Use sensors to perceive a situation, match sensory stimuli to a context, trigger actions based on the recognized context and adapt their behavior based on changes in their operating context |
-| Object recognition for validating challenges | is considered smart feature | Uses 'intelligent' image recognition mixed with the camera's sensor to recognize what object we are recycling, and validates with geolocalization if the user is in the correct location |
-| Login/Signup | allows users authentication | Implements authentication with email and password |
-| Points near me using Google Maps services | uses external services | Uses Google Maps services to know what recycling points are near me |
+## Implemented Features
 
 ## Eventual connectivity strategies
 
@@ -19,7 +10,7 @@
 | 2 | Home/posts page | When entered in home page there is no available internet connection | App looks for data in Hive Local Storage to retrieve posts saved in the box called 'posts' and show the most recent saved content | 4 | 3, 4 | 3.a [flutter], 2.c [iOS] | JSON |
 | 3 | Object recognition for validating challenges | user tries to use object recignition for validating a challenge | since API needs available connection, the button should be inactive and when pressed show a toast that mentions that there is not network available, please try again when connected | 3, 4 | 2, 6 | --- | --- |
 | 4 | Login | User is trying to log in without a connection | User should be able to login with the last email used, it will be stored in cache | 8 | 3 | 1.a [flutter] 2.a [iOS] | Strings |
-| 5 | Points near me using Google Maps services | user tries to find recycling points near the user whithout signal | since API needs available connection, the map should be replaced with a text that mentions that there is not network available, please try again when connected | 3, 4 | 2, 6 | --- | --- |
+| 5 | Points near me using Google Maps services | user tries to find recycling points near the user without signal | since API needs available connection, the map should be replaced with a text that mentions that there is not network available, please try again when connected | 3, 4 | 2, 6 | --- | --- |
 
 ## Business Questions
 
@@ -49,6 +40,28 @@
 | 9 | 4 | What percentage of challenges that are in partnership with a brand are being completed? | This could be valuable information to possible partnerships to show the effectiveness of an alliance with us | Santiago | crear campo IsBranded en challenges y en power BI |
 | 10 | 5 | Which category has the most accumulated upvotes? | This is a type 5 question because it combines user experience and analytics. It improves user experience by identifying the most interacted-with category, and it aids analytics by revealing optimal ad placement opportunities in those high-engagement areas. | Camilo | Database / Power BI |
 
+## Implemented Features - Local Storage, Multithreading, Caching Strategies (Flutter)
+| Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
+| ---- | ---- | ----- | ----- |
+| Upload a post | |  |  |
+| View home/posts page | |  |  |
+| Object recognition for validating challenges | |  |  |
+| Login | |  |  |
+| Points near me | |  |  |
+| View challenges | |  |  |
+| View rewards | |  |  |
+
+
+## Implemented Features - Local Storage, Multithreading, Caching Strategies (Swift)
+| Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
+| ---- | ---- | ----- | ----- |
+| Upload a post | |  |  |
+| View home/posts page | |  |  |
+| Object recognition for validating challenges | |  |  |
+| Login | |  |  |
+| Points near me | |  |  |
+| View challenges | |  |  |
+| View rewards | |  |  |
 
 ## Multi-threading/concurrency strategy
 
