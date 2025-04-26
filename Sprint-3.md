@@ -14,15 +14,15 @@
 
 ## Eventual connectivity strategies
 
-| Id | Functionality | Event description | System response | Possible antipatterns | Caching + Retrieving strategy | Storage Type | Stored data type |
+| Id | Functionality | Event description | System response | Possible anti-patterns | Caching + Retrieving strategy | Storage Type | Stored data type |
 | --- | --- | --- | --- | --- | --- | --- | ---|
 | 1 | Upload posts | When uploading posts the phone has no signal | Information should be queued for being sent when signal is available again | 8, 9 | 4 | 3.b [flutter], 2.b [iOS] | Strings |
-| 2 | Home/posts page | When entered in home page there is no available internet connection | App looks for data in Local Storage to retrieve posts saved in the box called 'posts' and show the most recent saved content | 4 | 3, 4, 6 | 3.a [flutter], [iOS- N/A] | JSON |
+| 2 | Home/posts page | When entered in home page there is no available internet connection | App looks for data in Local Storage to retrieve posts saved in the box called 'posts' and show the most recent saved content | 4 | 3, 4, 6 | 3.a [flutter], 2.c [iOS] | JSON |
 | 3 | Object recognition for validating challenges | User tries to use object recognition for validating a challenge | Since API needs available connection, the button should be inactive and when pressed show a toast that mentions that there is not network available, please try again when connected | 3, 4 | 2, 6 | --- | --- |
-| 4 | Login | User is trying to log in without a connection | User should be able to login with the last email used, it will be stored in cache | 8 | 3,6 | 1.a [flutter] [iOS- N/A] | Strings |
+| 4 | Login | User is trying to log in without a connection | User should be able to login with the last email used, it will be stored in cache | 8 | 3,6 | 1.a [flutter] 2.a [iOS] | Strings |
 | 5 | Points near me using Google Maps services | user tries to find recycling points near the user without signal | since API needs available connection, the map should be replaced with a text that mentions that there is not network available, please try again when connected | 3, 4 | 2, 6, - | --- | --- |
-| 6 | View challenges | User tries to view challenge list without signal | Challenges that are stored in the app should be visible | 3, 4 | 2, 6 | [iOS - N/A] | [iOS - JSON] |
-| 7 | View challenges | User tries to view reward list without signal | Challenges that are stored in the app should be visible | 3, 4 | 2, 6 | [iOS - N/A] | [iOS - JSON] |
+| 6 | View challenges | User tries to view challenge list without signal | Challenges that are stored in the app should be visible | 3, 4 | 2, 6 | 2.d [iOS] | [iOS - JSON] |
+| 7 | View challenges | User tries to view reward list without signal | Challenges that are stored in the app should be visible | 3, 4 | 2, 6 | 2.d [iOS] | [iOS - JSON] |
 
 ## Business Questions
 
@@ -42,18 +42,6 @@
 ## Implemented Features - Local Storage, Multithreading, Caching Strategies (Flutter)
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
 | ---- | ---- | ----- | ----- |
-| Upload a post | | N/a |  |
-| View home/posts page | | N/a |  |
-| Object recognition for validating challenges | | N/a |  |
-| Login | | N/a |  |
-| Points near me | | YES |  |
-| View challenges | | N/a |  |
-| View rewards | | N/a |  |
-
-
-## Implemented Features - Local Storage, Multithreading, Caching Strategies (Swift)
-| Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
-| ---- | ---- | ----- | ----- |
 | Upload a post | |  |  |
 | View home/posts page | |  |  |
 | Object recognition for validating challenges | |  |  |
@@ -61,6 +49,18 @@
 | Points near me | |  |  |
 | View challenges | |  |  |
 | View rewards | |  |  |
+
+
+## Implemented Features - Local Storage, Multithreading, Caching Strategies (Swift)
+| Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
+| ---- | ---- | ----- | ----- |
+| Upload a post | Files + User Defaults| NA | NA |
+| View home/posts page | NA (Core data in Viva Voce) | NA | NA |
+| Object recognition for validating challenges | NA | NA | NA |
+| Login | NA | NA | NA |
+| Points near me | NA | Task + Async execution | NA |
+| View challenges | Other (in memory)| NA | NSCache |
+| View rewards | Other (in memory) | NA | NSCache |
 
 ## Detail
 
@@ -181,9 +181,10 @@ The UI will automatically update when the markers are ready, thanks to Provider.
 
 Once the app loads the NearMe tab, the terminal will show the number of loaded markers and their coordinates, which helps you verify the async task:
 
-![image](https://github.com/user-attachments/assets/b286f297-74a2-4b20-b0ff-3c1609666a51)
+<img src="https://github.com/user-attachments/assets/b286f297-74a2-4b20-b0ff-3c1609666a51" alt="image" width="500"/>
 
-### Swift (Loading map locations)
+
+### Swift 
 
 #### Asynchronously loading map locations when the user enters the app. 
 
