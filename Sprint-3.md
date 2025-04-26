@@ -465,134 +465,71 @@ Once the internet connection is restored, the posts are synchronized from the qu
 
 ### Flutter
 
-To guarantee users always see fresh content when online and can browse at least 10 posts when offline, we implemented a **“Network First, then Cache”** strategy using **SharedPreferences**. Below is a step-by-step breakdown with code snippets taken directly from **`Home.dart`**.
+We implemented a dual-layer caching strategy:
+
+| Layer                  | Purpose                                      | Implementation                                     |
+|------------------------|----------------------------------------------|----------------------------------------------------|
+| **SQLite**             | Stores up to 15 recent posts for offline access | `PostDatabase` & `PostsRepository` (details above) |
+| **CachedNetworkImage** | Efficiently caches post images locally       | CachedNetworkImage widget                          |
 
 ---
 
-#### 1. Prepare data for JSON
+#### 1. SQLite caching for structured post data
 
-Firestore returns types like `Timestamp` that aren’t JSON‑friendly. We recursively convert any `Timestamp` (and nested structures) into primitive values:
-
-```dart
-/// Convert any non‑JSON‑friendly value (e.g. Timestamp)
-/// into a serializable format.
-Map<String, dynamic> _sanitize(Map<String, dynamic> raw) {
-  final out = <String, dynamic>{};
-  raw.forEach((k, v) {
-    if (v is Timestamp) {
-      out[k] = v.millisecondsSinceEpoch;
-    } else if (v is Map) {
-      out[k] = _sanitize(v.cast<String, dynamic>());
-    } else if (v is List) {
-      out[k] = v
-          .map((e) => e is Map
-              ? _sanitize(e.cast<String, dynamic>())
-              : e)
-          .toList();
-    } else {
-      out[k] = v;
-    }
-  });
-  return out;
-}
-```
+*(… detailed above in local storage section …)*
 
 ---
 
-#### 2. Write the cache after each successful fetch
+#### 2. CachedNetworkImage for image caching
 
-Once we receive data from Firestore, we take the first 10 posts, sanitize them, and store them in SharedPreferences:
+To improve the performance and responsiveness of the UI, particularly for loading post images, we employed the `CachedNetworkImage` widget. This library caches images locally after they are downloaded once, significantly reducing load times and network usage for subsequent views. It seamlessly manages the cache without explicit handling from our side, thus simplifying the implementation.
 
-```dart
-Future<void> _cachePosts(List<Map<String, dynamic>> posts) async {
-  final prefs = await SharedPreferences.getInstance();
-  final sanitized = posts.take(10).map(_sanitize).toList();
-  await prefs.setString('cached_posts', jsonEncode(sanitized));
-  if (kDebugMode) {
-    print(' cache updated (${sanitized.length} items)');
-  }
-}
-```
-
----
-
-#### 3. Read the cache in offline mode
-
-When there’s no connectivity, we load the JSON string from SharedPreferences and decode it back into a list of maps:
+**Code snippet implementing CachedNetworkImage**:
 
 ```dart
-Future<List<Map<String, dynamic>>> _getCachedPosts() async {
-  final prefs = await SharedPreferences.getInstance();
-  final raw = prefs.getString('cached_posts');
-  return raw == null
-      ? []
-      : List<Map<String, dynamic>>.from(jsonDecode(raw));
-}
-```
-
----
-
-#### 4. Choose between Firestore or cache when rendering
-
-In the `build` method, we use a single `FutureBuilder` to check connectivity. If **offline**, we load from cache; if **online**, we listen to Firestore and then call `_cachePosts`:
-
-```dart
-Expanded(
-  child: FutureBuilder<ConnectivityResult>(
-    future: Connectivity().checkConnectivity(),
-    builder: (context, connSnap) {
-      if (!connSnap.hasData) {
-        return const Center(child: CircularProgressIndicator());
-      }
-      final offline = connSnap.data == ConnectivityResult.none;
-
-      // OFFLINE → LOAD CACHE
-      if (offline) {
-        return FutureBuilder<List<Map<String, dynamic>>>(
-          future: _getCachedPosts(),
-          builder: (context, cacheSnap) {
-            if (!cacheSnap.hasData) {
-              return const Center(child: CircularProgressIndicator());
-            }
-            final cached = cacheSnap.data!;
-            if (cached.isEmpty) {
-              return const Center(child: Text('No cached posts available'));
-            }
-            final filtered = _applySearchFilter(cached);
-            return _buildPostsList(filtered);
-          },
-        );
-      }
-
-      // ONLINE → FIRESTORE + UPDATE CACHE
-      return StreamBuilder<QuerySnapshot>(
-        stream: postsStream,
-        builder: (context, snap) {
-          if (!snap.hasData) {
-            return const Center(child: CircularProgressIndicator());
-          }
-          final dataMaps = snap.data!.docs.map((d) {
-            final m = d.data() as Map<String, dynamic>;
-            m['id'] = d.id;
-            return m;
-          }).toList();
-
-          _cachePosts(dataMaps); // update cache
-          final filtered = _applySearchFilter(dataMaps);
-          return _buildPostsList(filtered);
-        },
-      );
-    },
+// home.dart (_postCard method)
+if (post.asset.isNotEmpty) ...[
+  const SizedBox(height: 8),
+  SizedBox(
+    width: double.infinity,
+    height: 350,
+    child: CachedNetworkImage(
+      imageUrl: _getImageUrl(post.asset),
+      fit: BoxFit.cover,
+      placeholder: (context, url) => const Center(
+        child: CircularProgressIndicator(),
+      ),
+      errorWidget: (context, url, error) => const Center(
+        child: Icon(Icons.error, color: Colors.red, size: 50),
+      ),
+    ),
   ),
-),
+],
 ```
+
+*Explanation of the code snippet*:
+
+- `imageUrl`: Dynamically generates the full URL for the Cloudinary-hosted image.
+- `fit`: Ensures the image covers the provided space uniformly.
+- `placeholder`: Shows a circular progress indicator while the image loads, enhancing user feedback.
+- `errorWidget`: Gracefully handles errors by displaying a red error icon if the image fails to load, enhancing UX by clearly communicating load issues.
+
+*Why CachedNetworkImage?*
+
+- **Improved Loading Times**: Subsequent image loads are immediate, enhancing UI responsiveness.
+- **Offline Capabilities**: Allows the user to see previously loaded images even without network connectivity.
+- **Reduced Data Usage**: Limits repeated network requests, saving bandwidth and reducing server load.
 
 ---
 
-> **Strategy summary**  
-> 1. **Network First**: on Home load, attempt to fetch from Firestore.  
-> 2. **Write‑through Cache**: store the latest 10 posts locally in SharedPreferences.  
-> 3. **Offline Fallback**: when offline, load posts from the local cache.
+#### Benefits of our caching strategy:
+
+- **Enhanced User Experience**: Instantaneous content loading and smooth interactions, even without network connectivity.
+- **Data Efficiency**: Minimized network requests and optimized bandwidth usage.
+- **Clean Architecture**: Clear separation between UI and data logic, facilitating maintainability.
+- **Ease of Testing**: Abstraction of caching logic simplifies testing processes.
+
+> **Key Insight**: Combining a structured SQLite cache with CachedNetworkImage provides a comprehensive and efficient caching mechanism, greatly enhancing the application's reliability and performance across various connectivity conditions.
 
 ### Swift
 
