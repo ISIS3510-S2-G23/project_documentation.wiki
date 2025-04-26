@@ -21,7 +21,8 @@
 ### Analytics pipeline (AP) design
 
 <img src="https://github.com/user-attachments/assets/f9053c34-ce33-4a40-b0ce-be88c4ac647f" alt="analitics pipeline" height="450px">
-![image](https://github.com/user-attachments/assets/9ca567b7-52b1-4123-92ee-3c05a9093a86)
+
+![image](https://github.com/user-attachments/assets/cdcfa76e-47e4-4213-a245-1e8858cf0518)
 
 
 #### 1. Data Collection  
