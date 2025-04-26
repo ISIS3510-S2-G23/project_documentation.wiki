@@ -285,7 +285,7 @@ One way to verify that this async execution works is through terminal messages. 
 
 ### Flutter 
 
-#### Local Storage for persistent logged in states
+#### Local Storage for persistent logged in states (Login/Logout)
 
 To implement a login/logout system that remembers the user’s session using SharedPreferences, we followed this strategy:
 
@@ -308,7 +308,7 @@ Then, the app navigates back to the login screen and clear any relevant user dat
 
 This approach ensures that the user won’t have to log in again every time the app is reopened, unless they manually log out.
 
-#### LocalStorage with hive for recent posts (mixed with EC strategy)
+#### LocalStorage with hive for recent posts (Home page)
 
 To implement a “Network First, then Cache” strategy using Hive in Ecosphere, we followed a structure to ensure users always get the most up-to-date content when online, and a functional experience when offline.
 
