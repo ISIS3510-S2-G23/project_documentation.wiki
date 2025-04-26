@@ -62,6 +62,8 @@
 | View challenges | |  |  |
 | View rewards | |  |  |
 
+## Detail
+
 ## Multi-threading/concurrency strategy
 
 ### Flutter
@@ -592,6 +594,33 @@ Expanded(
 > 3. **Offline Fallback**: when offline, load posts from the local cache.
 
 ### Swift
+
+##### NSCache for Offline Access to Challenges
+
+For the app, it's critical that users can see their pending (incomplete) challenges even when they're offline. This improves user experience by providing continuity, regardless of connectivity. To implement this, we use the "Network falling back to cache (3)" strategy :
+
+Primary: Always try to fetch the latest challenge data from the network.
+
+Fallback: If the device is offline, present the cached list of challenges instead.
+
+NSCache is chosen because it’s an efficient, memory-based caching mechanism that automatically evicts objects when under memory pressure—making it well-suited for temporary, in-session data like lists of challenges.
+
+1. On startup, tries to load cached challenges so users see something even if they're offline.
+
+<img width="395" alt="image" src="https://github.com/user-attachments/assets/3b75d4dd-e801-496c-b5d4-4056a3a14ae6" />
+
+2. After downloading from the network, stores the incomplete challenges for offline use
+
+<img width="406" alt="image" src="https://github.com/user-attachments/assets/bb9ab814-cb4d-483e-8134-e6e696aa8746" />
+
+3. Only fetches from the network if possible; otherwise, sticks with cached data
+
+<img width="519" alt="image" src="https://github.com/user-attachments/assets/858d57b7-349b-4cbf-b2d3-b22aed65d623" />
+
+4. Finally, it encodes and decodes the array of challenges to/from cache as needed.
+
+<img width="684" alt="image" src="https://github.com/user-attachments/assets/b77934d3-5641-43c7-8b88-0f0c3054f31a" />
+
 
 ## Ethics video
 
