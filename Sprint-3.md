@@ -476,6 +476,14 @@ We implemented a dual-layer caching strategy:
 
 #### 1. SQLite caching for structured post data
 
+We implemented a structured local storage solution using SQLite to reliably cache the 15 most recent posts. This ensures quick and consistent access to post data when offline or when network connectivity is limited. SQLite provides efficient querying, reliable transactions, and structured data storage, significantly improving the application's responsiveness and usability under varying network conditions.  
+
+Here's a quick overview of the flow:
+
+- **Online Scenario:** Posts are fetched from Firestore, sanitized, structured, and immediately cached in SQLite through transactional inserts.
+- **Offline Scenario:** The app seamlessly retrieves posts directly from SQLite, ensuring users always have access to content previously loaded when connectivity was available.
+
+
 *(… detailed above in local storage section …)*
 
 ---
