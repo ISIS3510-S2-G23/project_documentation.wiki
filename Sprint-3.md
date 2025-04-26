@@ -42,13 +42,13 @@
 ## Implemented Features - Local Storage, Multithreading, Caching Strategies (Flutter)
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
 | ---- | ---- | ----- | ----- |
-| Upload a post | |  |  |
-| View home/posts page | |  |  |
-| Object recognition for validating challenges | |  |  |
-| Login | |  |  |
-| Points near me | |  |  |
-| View challenges | |  |  |
-| View rewards | |  |  |
+| Upload a post | | N/a |  |
+| View home/posts page | | N/a |  |
+| Object recognition for validating challenges | | N/a |  |
+| Login | | N/a |  |
+| Points near me | | YES |  |
+| View challenges | | N/a |  |
+| View rewards | | N/a |  |
 
 
 ## Implemented Features - Local Storage, Multithreading, Caching Strategies (Swift)
