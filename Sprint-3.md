@@ -1,44 +1,43 @@
 # Content
 
 ## Implemented Features
+| Feature | 
+| ---- | 
+| Upload a post | 
+| View home/posts page | 
+| Object recognition for validating challenges |
+| Login |
+| Points near me | 
+| View challenges | 
+| View rewards | 
+
 
 ## Eventual connectivity strategies
 
 | Id | Functionality | Event description | System response | Possible antipatterns | Caching + Retrieving strategy | Storage Type | Stored data type |
 | --- | --- | --- | --- | --- | --- | --- | ---|
 | 1 | Upload posts | When uploading posts the phone has no signal | Information should be queued for being sent when signal is available again | 8, 9 | 4 | 3.b [flutter], 2.c [iOS] | Strings |
-| 2 | Home/posts page | When entered in home page there is no available internet connection | App looks for data in Hive Local Storage to retrieve posts saved in the box called 'posts' and show the most recent saved content | 4 | 3, 4 | 3.a [flutter], 2.c [iOS] | JSON |
-| 3 | Object recognition for validating challenges | user tries to use object recignition for validating a challenge | since API needs available connection, the button should be inactive and when pressed show a toast that mentions that there is not network available, please try again when connected | 3, 4 | 2, 6 | --- | --- |
+| 2 | Home/posts page | When entered in home page there is no available internet connection | App looks for data in Local Storage to retrieve posts saved in the box called 'posts' and show the most recent saved content | 4 | 3, 4 | 3.a [flutter], 2.c [iOS] | JSON |
+| 3 | Object recognition for validating challenges | User tries to use object recognition for validating a challenge | Since API needs available connection, the button should be inactive and when pressed show a toast that mentions that there is not network available, please try again when connected | 3, 4 | 2, 6 | --- | --- |
 | 4 | Login | User is trying to log in without a connection | User should be able to login with the last email used, it will be stored in cache | 8 | 3 | 1.a [flutter] 2.a [iOS] | Strings |
 | 5 | Points near me using Google Maps services | user tries to find recycling points near the user without signal | since API needs available connection, the map should be replaced with a text that mentions that there is not network available, please try again when connected | 3, 4 | 2, 6 | --- | --- |
+| 6 | View challenges | User tries to view challenge list without signal | Challenges that are stored in the app should be visible | 3, 4 | 2, 6 | --- | --- |
+| 7 | View challenges | User tries to view reward list without signal | Rhallenges that are stored in the app should be visible | 3, 4 | 2, 6 | --- | --- |
 
 ## Business Questions
 
-| Type | Question | Purpose |
-| --- | --- | --- |
-| 1 | What is the most common reason for app terminations (e.g., force closes, out-of-memory errors)? | As a development team, this helps us determine where we should focus our efforts to improve app performance |
-| 1 | How long does it take for the app to launch? | As a development team, this helps us measure the app's performance to try and enhance it. |
-| 2 | What is the mean interaction time from the user with the app? | A comparison month by month would give us and insight on the performance of the engagement strategies to adjust them and make the experience of the user on the app better |
-| 3 | Which screens are most viewed by users within the app? | This provides insights on user preferences to refine the app's layout and promote popular content effectively |
-| 3 | What percentage of the uploaded content is categorized by the user?  | If people are not categorizing the content it could be an indicator that we need to remove the feature |
-| 3 | How long does it take for a person to complete the challenges? | As developers it helps us understand the use of the "challenges" functionality and modify the quantity or content of these |
-| 4 | How many users have used the platform over the last 30 days? | This can help us show our potential investors that our platform has a certain number of users and that our audience is growing |
-| 4 | How many users do we have in the database, broken down by age group and gender? | Information is valuable. When disclosing the data management we can add clauses of sharing the data with interested parties or use it ourselves to send publicity to the user directly based on their demographics |
-| 4 | What percentage of challenges that are in partnership with a brand are being completed? | This could be valuable information to possible partnerships to show the effectiveness of an alliance with us |
-| 5 | Which category has the most accumulated upvotes? | This is a type 5 question because it combines user experience and analytics. It improves user experience by identifying the most interacted-with category, and it aids analytics by revealing optimal ad placement opportunities in those high-engagement areas. |
-
-| No.| Type | Question | Purpose | Assign Person | Implication |
-| ---| --- | --- | --- | --- | --- |
+| No.| Type | Question | Purpose | Assigned Person |
+| ---| --- | --- | --- | --- |
 | 1 | 1 | What is the most common reason for app terminations (e.g., force closes, out-of-memory errors)? | As a development team, this helps us determine where we should focus our efforts to improve app performance | Pre requisite | Logs |
-| 2 | 1 | How long does it take for the app to launch? | As a development team, this helps us measure the app's performance to try and enhance it. | Pre requisite | Logs |
-| 3 | 2 | What is the user's progress in a specific challenge? | It allows users to track their progress in specific challenges, ideally motivating them to increase their usage of the app. Additionally, it helps us identify different challenges with particularly high or low participation | Pre requisite | Logs |
-| 4 | 3 | Which screens are most viewed by users within the app? | This provides insights on user preferences to refine the app's layout and promote popular content effectively | Pre requisite | Logs |
-| 5 | 3 | What percentage of the uploaded content is categorized by the user?  | If people are not categorizing the content it could be an indicator that we need to remove the feature | Pre requisite | Database / PowerBI |
-| 6 | 3 | How many posts include media (video, images)? | This helps determine whether users actively engage with multimedia or if we should limit media upload options | Natalia | Database / PowerBI |
-| 7 | 4 | How many users have used the platform over the last 30 days? | This can help us show our potential investors that our platform has a certain number of users and that our audience is growing | Paulina | logs|
-| 8 | 4 | What is the mean interaction time per view | Advertisers would be interested in knowing which views have the most engament, therefore this information could be sold  | Juan Sebastian | logs | 
-| 9 | 4 | What percentage of challenges that are in partnership with a brand are being completed? | This could be valuable information to possible partnerships to show the effectiveness of an alliance with us | Santiago | crear campo IsBranded en challenges y en power BI |
-| 10 | 5 | Which category has the most accumulated upvotes? | This is a type 5 question because it combines user experience and analytics. It improves user experience by identifying the most interacted-with category, and it aids analytics by revealing optimal ad placement opportunities in those high-engagement areas. | Camilo | Database / Power BI |
+| 2 | 1 | How long does it take for the app to launch? | As a development team, this helps us measure the app's performance to try and enhance it. | Pre requisite | 
+| 3 | 2 | What is the user's progress in a specific challenge? | It allows users to track their progress in specific challenges, ideally motivating them to increase their usage of the app. Additionally, it helps us identify different challenges with particularly high or low participation | Pre requisite |
+| 4 | 3 | Which screens are most viewed by users within the app? | This provides insights on user preferences to refine the app's layout and promote popular content effectively | Pre requisite | 
+| 5 | 3 | What percentage of the uploaded content is categorized by the user?  | If people are not categorizing the content it could be an indicator that we need to remove the feature | Pre requisite | 
+| 6 | 3 | How many posts include media (video, images)? | This helps determine whether users actively engage with multimedia or if we should limit media upload options | Natalia | 
+| 7 | 4 | How many users have used the platform over the last 30 days? | This can help us show our potential investors that our platform has a certain number of users and that our audience is growing | Paulina | 
+| 8 | 4 | What is the mean interaction time per view | Advertisers would be interested in knowing which views have the most engagement, therefore this information could be sold  | Juan Sebastian | 
+| 9 | 4 | What percentage of challenges that are in partnership with a brand are being completed? | This could be valuable information to possible partnerships to show the effectiveness of an alliance with us | Santiago | 
+| 10 | 5 | Which category has the most accumulated upvotes? | This is a type 5 question because it combines user experience and analytics. It improves user experience by identifying the most interacted-with category, and it aids analytics by revealing optimal ad placement opportunities in those high-engagement areas. | Camilo | 
 
 ## Implemented Features - Local Storage, Multithreading, Caching Strategies (Flutter)
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
@@ -182,7 +181,7 @@ Once the app loads the NearMe tab, the terminal will show the number of loaded m
 
 ![image](https://github.com/user-attachments/assets/b286f297-74a2-4b20-b0ff-3c1609666a51)
 
-### Swift
+### Swift (Loading map locations)
 
 #### Asynchronously loading map locations when the user enters the app. 
 
