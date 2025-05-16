@@ -51,7 +51,7 @@
 ## Eventual Connectivity Strategies
 | Id | Functionality | Event description | System response | Possible anti-patterns | Caching + Retrieving strategy | Storage Type | Stored data type |
 | --- | --- | --- | --- | --- | --- | --- | ---|
-| 1 | Add comment to a post | Adding a comment to a post when there is no connection | Information should be queued for being sent when signal is available again | 8, 9 | 4 | 3.b [flutter], 2.b [iOS] | Strings |
+| 1 | Add comment to a post | Adding a comment to a post when there is no connection | Information should be queued for being sent when signal is available again | 8, 9 | 4 | 3.b [flutter], 2.b [iOS] | JSON |
 | 2 | Add AI-Generated description to a post | Adding AI-generated description to a post based on its image when there is no connection | 2,3 | 2 | NA | NA |
 | 3 | Object recognition for trash storage | Capturing image of trash storage to recognize when there is no connection | 2,3 | 2 | NA | NA |
 
