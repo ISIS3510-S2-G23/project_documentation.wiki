@@ -6,6 +6,24 @@
 
 ### Flutter
 
+Antes
+
+#### CPU Profile (home)
+
+![image](https://github.com/user-attachments/assets/b94a2748-d3df-4f8a-b87d-09c617e5ebc7)
+
+
+#### Performance (home)
+
+![image](https://github.com/user-attachments/assets/a6527219-f32d-45e6-97d6-85a168fbc821)
+
+
+#### Memory (home)
+
+![image](https://github.com/user-attachments/assets/d2ebf4e4-7f6a-499c-ba33-87210a861754)
+
+
+
 ### Swift
 
 ## Implemented Features
