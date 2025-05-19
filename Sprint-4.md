@@ -81,7 +81,7 @@ While the app provides users a positive eco-friendly experience, it also collect
 | 1 | -- | -- | -- |
 | 2 | -- | -- | -- | 
 | 3 | -- | -- | -- | -- |
-| 4 | -- | -- | --| -- | 
+| 4 | 2 | How many news-related notifications those a user have?  | -- | Santiago  | 
 | 5 | 3 | What percentage of posta have comments?  | This provides insights on how relevant the feature is for users, which helps prioritize the importance of improving/maintaining the feature | Juan Sebastian | 
 
 ## Eventual Connectivity Strategies
