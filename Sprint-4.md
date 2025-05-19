@@ -2,27 +2,45 @@
 
 ## Value Proposition (based on features, BQs, revenue model, and collected data)
 
+Our application acts as a social network for environmental awareness and sustainable living. Users can share recycling tips, find nearby recycling points, and participate in challenges to encourage eco-friendly habits. The platform prioritizes user-generated content with a voting system to highlight the most relevant and practical advice. Additionally, gamification elements, such as challenges and rewards, incentivize participation and long-term engagement. 
+
+The features implemented in the app allow users to have a positive experience while on the app. Firstly, it makes community engagement simpler, by letting users create and categorize posts, as well comment on other user's content. Secondly, it improves their eco-friendly experience. Features like finding nearby locations and participating in challenges make the user feel rewarded for their behavior. Thirdly, out smart features allow users to take advantage of generative AI in their daily life, by registering challenge completion or automatically generating a post description based on a picture.  
+
+While the app provides users a positive eco-friendly experience, it also collects a lot of useful information, not only for developers, but for advertisers too. We measure user engagement in terms of posts, activity in different views, and usage of the app and its features. This information could be useful for spotting trends, evaluating advertising efforts, and improving and prioritizing features. One of the most important factors of the data we collect is that it is not private or personal information, instead, it is obtained by aggregating usage events and metrics. By doing so, we ensure data privacy on a personal level for our users.
+
+##### Revenue Model
+* Sponsored Content – The app will collaborate with eco-friendly brands, recycling organizations, and sustainable product companies to promote their initiatives. Businesses can sponsor challenges ensuring their products or services reach an engaged audience interested in sustainability.
+
+* Advertisements – Business can advertise their products and services in the app. This can be boosted by the data and information we collect from users, which can guide advertisers to select which types of posts or views receive the most engagement.  
+
+##### Value Proposition
+* Community-Driven Insights – Unlike generic online resources, the app provides locally relevant and practical sustainability tips contributed by real users.
+* Centralized Information – Users can easily find verified recycling points, reducing the effort required to recycle properly.
+* Gamification & Rewards – Challenges and reward-based incentives encourage continuous engagement and behavior change.
+* Convenience & Accessibility – The app simplifies the process of finding recycling locations, learning eco-friendly habits, and tracking sustainability efforts in one place.
+* Impactful Action – Users can contribute to a collective movement, making a tangible difference in environmental conservation while connecting with like-minded individuals.
+
+
+
 ## Optimizations
 
 ### Flutter
 
-Antes
+**Before**
 
 #### CPU Profile (home)
 
-![image](https://github.com/user-attachments/assets/b94a2748-d3df-4f8a-b87d-09c617e5ebc7)
-
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/b94a2748-d3df-4f8a-b87d-09c617e5ebc7" />
 
 #### Performance (home)
 
-![image](https://github.com/user-attachments/assets/a6527219-f32d-45e6-97d6-85a168fbc821)
 
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/a6527219-f32d-45e6-97d6-85a168fbc821" />
 
 #### Memory (home)
 
-![image](https://github.com/user-attachments/assets/d2ebf4e4-7f6a-499c-ba33-87210a861754)
 
-
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/d2ebf4e4-7f6a-499c-ba33-87210a861754" />
 
 ### Swift
 
