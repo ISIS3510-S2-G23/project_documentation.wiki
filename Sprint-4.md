@@ -68,7 +68,7 @@ We found the most important optimization opportunitie in home page, so we focuse
 #### 3. Implementation
 
 ##### File Location:
-`/lib/pages/home/home_page.dart`
+`/lib/pages/home/home.dart`
 
 ##### A. Replaced Network Images
 
