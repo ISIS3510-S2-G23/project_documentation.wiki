@@ -116,7 +116,8 @@ const Text("Popular Posts");
 
 ##### CPU Profile (home)
 
-> <img width="800" alt="image" src="" />
+![image](https://github.com/user-attachments/assets/78892e31-0c51-4253-bb94-d63c47d457df)
+
 
 ##### Performance (home)
 
