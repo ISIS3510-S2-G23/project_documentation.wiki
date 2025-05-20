@@ -120,15 +120,11 @@ const Text("Popular Posts");
 
 ##### Performance (home)
 
-> <img width="800" alt="image" src="" />
+![image](https://github.com/user-attachments/assets/a5af44c3-6ca3-4893-bf99-d4eb52698caf)
+
 
 ##### Memory (home)
 
-**Before**
-
-> <img width="800" alt="image" src="" />
-
-**After**
 
 ![image](https://github.com/user-attachments/assets/5200293b-6568-4992-b778-24bc370baf70)
 
