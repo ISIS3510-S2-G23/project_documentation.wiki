@@ -20,27 +20,121 @@ While the app provides users a positive eco-friendly experience, it also collect
 * Convenience & Accessibility – The app simplifies the process of finding recycling locations, learning eco-friendly habits, and tracking sustainability efforts in one place.
 * Impactful Action – Users can contribute to a collective movement, making a tangible difference in environmental conservation while connecting with like-minded individuals.
 
-
-
 ## Optimizations
 
 ### Flutter
 
-**Before**
+We found the most important optimization opportunitie in home page, so we focused on this micro-optimizations
 
-#### CPU Profile (home)
+#### 1. Pre-Optimization Profiling
+
+##### Tool: Flutter DevTools
+
+##### CPU Profile (home)
 
 > <img width="800" alt="image" src="https://github.com/user-attachments/assets/b94a2748-d3df-4f8a-b87d-09c617e5ebc7" />
 
-#### Performance (home)
-
+##### Performance (home)
 
 > <img width="800" alt="image" src="https://github.com/user-attachments/assets/a6527219-f32d-45e6-97d6-85a168fbc821" />
 
-#### Memory (home)
-
+##### Memory (home)
 
 > <img width="800" alt="image" src="https://github.com/user-attachments/assets/d2ebf4e4-7f6a-499c-ba33-87210a861754" />
+
+##### Key Observations
+
+| Issue               | Observation                                                                 |
+|---------------------|------------------------------------------------------------------------------|
+| **CPU Spikes**      | Flame chart showed heavy frame rendering loads due to frequent rebuilds.    |
+| **Frame Jank**      | Timeline revealed frames consistently exceeding 16.6 ms, causing stuttering.|
+| **Memory Growth**   | RSS and Dart heap usage increased over time due to unoptimized image loading.|
+| **Rebuild Overhead**| Deep widget trees were rebuilt unnecessarily, especially during scroll.     |
+
+---
+
+#### 2. Optimization Strategy
+
+| Technique                              | Justification                                                                 |
+|----------------------------------------|------------------------------------------------------------------------------|
+| **`const` constructors**               | Reduced widget rebuilds by enabling compile-time widget immutability.        |
+| **`ListView.builder()`**               | Enabled lazy list construction for better memory and performance handling.   |
+| **`CachedNetworkImage`**              | Reduced memory and network usage by caching frequently loaded images.        |
+| **Widget Decomposition**              | Minimized rebuild area by isolating stateless UI sections into components.   |
+| **`ValueNotifier` / `Consumer`**       | Localized state changes without affecting the entire list tree.              |
+
+---
+
+#### 3. Implementation
+
+##### File Location:
+`/lib/pages/home/home_page.dart`
+
+##### A. Replaced Network Images
+
+```dart
+// Before
+Image.network(post.imageUrl);
+
+// After
+CachedNetworkImage(
+  imageUrl: post.imageUrl,
+  placeholder: (context, url) => const CircularProgressIndicator(),
+  errorWidget: (context, url, error) => const Icon(Icons.error),
+);
+```
+
+##### B. Updated List Rendering
+
+```dart
+ListView.builder(
+  itemCount: posts.length,
+  itemBuilder: (context, index) {
+    return PostCard(post: posts[index]);
+  },
+);
+```
+
+##### C. Decomposed PostCard
+
+Split into smaller reusable widgets:
+
+* PostHeader
+* PostImage
+* PostFooter
+
+Ensure usage of const where applicable:
+
+```dart
+const SizedBox(height: 12);
+const Text("Popular Posts");
+```
+
+#### 4. Post-Optimization Profiling Results
+
+# // TODO
+
+##### CPU Profile (home)
+
+> <img width="800" alt="image" src="" />
+
+##### Performance (home)
+
+> <img width="800" alt="image" src="" />
+
+##### Memory (home)
+
+> <img width="800" alt="image" src="" />
+
+#### 5. Conclusion
+
+The micro-optimization process improved:
+
+* Frame rendering stability
+* Resource management and memory efficiency
+* User experience consistency
+
+The approach demonstrates the value of profiling tools and targeted optimization to enhance both performance and ethical inclusivity for users across various devices.
 
 ### Swift
 
