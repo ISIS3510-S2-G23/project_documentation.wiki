@@ -189,7 +189,7 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
 | ---- | ---- | ----- | ----- |
 | Add comment to a post | -- |  -- |  -- |
-| Add AI-Generated description to a post |  -- |  -- |  -- |
+| Add AI-Generated description to a post | NA | Isolates (compute), Future + await + async handler | LRU cache |
 | Object recognition for trash storage |  -- |  -- |  -- |
 
 
