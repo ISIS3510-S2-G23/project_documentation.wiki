@@ -112,12 +112,13 @@ const Text("Popular Posts");
 
 #### 4. Post-Optimization Profiling Results
 
-# // TODO
-
 ##### CPU Profile (home)
 
 ![image](https://github.com/user-attachments/assets/78892e31-0c51-4253-bb94-d63c47d457df)
 
+Noticeably reduced stack depth and frequency of method calls.
+* Improvement: Fewer rebuilds and optimized render passes due to widget decomposition and const constructors.
+* Focus: Calls like Element.rebuild, StatefulElement.performRebuild, and RenderBox.paint now appear more efficiently managed.
 
 ##### Performance (home)
 
@@ -125,17 +126,25 @@ const Text("Popular Posts");
 
 ![image](https://github.com/user-attachments/assets/c6a8c7c7-7adf-44f9-a9f1-3b200bb3bdf6)
 
+Fewer (only one or two) red bars, stable and consistent frame timing around 55–60 FPS average.
+* Improvement: Smoother UI interactions and better scroll performance.
+* Analysis: Heavy frames have been mitigated, likely thanks to ListView.builder, better layout caching, and lighter widget trees.
 
 **Part-2**
 
 ![image](https://github.com/user-attachments/assets/a5af44c3-6ca3-4893-bf99-d4eb52698caf)
 
+Even, repetitive GPU raster patterns indicating predictable rendering cycles and better surface commit consistency.
+* Improvement: Strong evidence of reduced layout shifts and render instability.
+* Analysis: Animation and surface update frames are well-balanced, showing good separation of workload across threads.
 
 ##### Memory (home)
 
-
 ![image](https://github.com/user-attachments/assets/5200293b-6568-4992-b778-24bc370baf70)
 
+RSS reduced to ~635 MB, and heap allocation more stable over time (around 21 MB allocated, 19 MB Dart usage).
+* Improvement: Better memory management likely due to CachedNetworkImage and widget caching.
+* Analysis: Garbage collection (GC) is now active (purple triangles), and memory doesn’t grow indefinitely, which suggests successful leak reduction.
 
 #### 5. Conclusion
 
@@ -200,7 +209,7 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
 | ---- | ---- | ----- | ----- |
 | Add comment to a post | -- |  -- |  -- |
-| Add AI-Generated description to a post | NA | Isolates (compute), Future + await + async handler | LRU cache |
+| Add AI-Generated description to a post | PathUtils API on Android | Isolates (compute), Future + await + async handler | LRU cache |
 | Object recognition for trash storage |  -- |  -- |  -- |
 
 
