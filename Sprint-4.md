@@ -124,7 +124,14 @@ const Text("Popular Posts");
 
 ##### Memory (home)
 
+**Before**
+
 > <img width="800" alt="image" src="" />
+
+**After**
+
+![image](https://github.com/user-attachments/assets/5200293b-6568-4992-b778-24bc370baf70)
+
 
 #### 5. Conclusion
 
