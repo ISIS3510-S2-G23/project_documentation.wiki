@@ -174,7 +174,7 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | ---| --- | --- | --- | --- |
 | 1 | -- | -- | -- |
 | 2 | -- | -- | -- | 
-| 3 | -- | -- | -- | -- |
+| 3 | 2 | What is the average time users spend reading a post before scrolling to the next one? | This provides insights about if the posts UX is usable or not, if users are taking too much time uploading a post we can conclude it must be redefined | Camilo |
 | 4 | 2 | How many news-related notifications those a user have?  | -- | Santiago  | 
 | 5 | 3 | What percentage of posta have comments?  | This provides insights on how relevant the feature is for users, which helps prioritize the importance of improving/maintaining the feature | Juan Sebastian | 
 
@@ -188,7 +188,7 @@ The approach demonstrates the value of profiling tools and targeted optimization
 ## Implemented Features - Local Storage, Multithreading, Caching Strategies (Flutter)
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
 | ---- | ---- | ----- | ----- |
-| Add comment to a post | --|  -- |  -- |
+| Add comment to a post | -- |  -- |  -- |
 | Add AI-Generated description to a post |  -- |  -- |  -- |
 | Object recognition for trash storage |  -- |  -- |  -- |
 
