@@ -121,6 +121,13 @@ const Text("Popular Posts");
 
 ##### Performance (home)
 
+**Part-1**
+
+![image](https://github.com/user-attachments/assets/c6a8c7c7-7adf-44f9-a9f1-3b200bb3bdf6)
+
+
+**Part-2**
+
 ![image](https://github.com/user-attachments/assets/a5af44c3-6ca3-4893-bf99-d4eb52698caf)
 
 
