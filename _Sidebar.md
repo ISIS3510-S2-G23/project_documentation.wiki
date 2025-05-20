@@ -19,15 +19,5 @@
 ***
 [Sprint 3](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/Sprint-3)
 
-> * [MS9](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS9)
-> * [MS10](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS10)
-> * [MS11](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS11)
-> * [MS12](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS12)
-
 ***
 [Sprint 4](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/Sprint-4)
-
-> * [MS13](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS13)
-> * [MS14](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS14)
-> * [MS15](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS15)
-> * [MS16](https://github.com/ISIS3510-S2-G23/project_documentation/wiki/MS16)
