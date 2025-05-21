@@ -224,4 +224,4 @@ The approach demonstrates the value of profiling tools and targeted optimization
 
 ## Ethics Video
 
-* [link to video](###)
+* [link to video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_mercado_uniandes_edu_co/EQzlPA6APlpLrM7JG07a784BiGoteAJONqrqNtuHQjeOyg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=nbbDtS)
