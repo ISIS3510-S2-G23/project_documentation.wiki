@@ -195,8 +195,8 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | 1 | -- | -- | -- |
 | 2 | -- | -- | -- | 
 | 3 | 2 | What is the average time users spend adding a post? | This provides insights about if the posts UX is usable or not, if users are taking too much time uploading a post we can conclude it must be redefined | Camilo |
-| 4 | 2 | How many news-related notifications those a user have?  | -- | Santiago  | 
-| 5 | 3 | What percentage of posta have comments?  | This provides insights on how relevant the feature is for users, which helps prioritize the importance of improving/maintaining the feature | Juan Sebastian | 
+| 4 | 2 | How many news-related notifications those a user have?  | This provides understanding about how users are experiencing notifications, if they are used or if they don't read them | Santiago  | 
+| 5 | 3 | What percentage of posts have comments?  | This provides insights on how relevant the feature is for users, which helps prioritize the importance of improving/maintaining the feature | Juan Sebastian | 
 
 ## Eventual Connectivity Strategies
 | Id | Functionality | Event description | System response | Possible anti-patterns | Caching + Retrieving strategy | Storage Type | Stored data type |
@@ -204,11 +204,12 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | 1 | Add comment to a post | Adding a comment to a post when there is no connection | Information should be queued for being sent when signal is available again | 8, 9 | 4 | 3.b [flutter], 2.b [iOS] | JSON |
 | 2 | Add AI-Generated description to a post | Adding AI-generated description to a post based on its image when there is no connection | 2,3 | 2 | NA | NA |
 | 3 | Object recognition for trash storage | Capturing image of trash storage to recognize when there is no connection | 2,3 | 2 | NA | NA |
+| 4 | View notifications | See cached notifications when there is no signal, if not, show a descriptive message. | 2,3 | 2 | NA | NA |
 
 ## Implemented Features - Local Storage, Multithreading, Caching Strategies (Flutter)
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
 | ---- | ---- | ----- | ----- |
-| Add comment to a post | -- |  -- |  -- |
+| View notifications | -- |  -- |  -- |
 | Add AI-Generated description to a post | PathUtils API on Android | Isolates (compute), Future + await + async handler | LRU cache |
 | Object recognition for trash storage |  -- |  -- |  -- |
 
@@ -221,5 +222,6 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | Add AI-Generated description to a post |  -- |  -- |  -- |
 
 
-
 ## Ethics Video
+
+* [link to video](###)
