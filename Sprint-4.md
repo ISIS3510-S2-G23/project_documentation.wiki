@@ -1,5 +1,7 @@
 # Content
 
+---
+
 ## Value Proposition (based on features, BQs, revenue model, and collected data)
 
 Our application acts as a social network for environmental awareness and sustainable living. Users can share recycling tips, find nearby recycling points, and participate in challenges to encourage eco-friendly habits. The platform prioritizes user-generated content with a voting system to highlight the most relevant and practical advice. Additionally, gamification elements, such as challenges and rewards, incentivize participation and long-term engagement. 
@@ -19,6 +21,8 @@ While the app provides users a positive eco-friendly experience, it also collect
 * Gamification & Rewards – Challenges and reward-based incentives encourage continuous engagement and behavior change.
 * Convenience & Accessibility – The app simplifies the process of finding recycling locations, learning eco-friendly habits, and tracking sustainability efforts in one place.
 * Impactful Action – Users can contribute to a collective movement, making a tangible difference in environmental conservation while connecting with like-minded individuals.
+
+---
 
 ## Optimizations
 
@@ -109,6 +113,7 @@ Ensure usage of const where applicable:
 const SizedBox(height: 12);
 const Text("Popular Posts");
 ```
+---
 
 #### 4. Post-Optimization Profiling Results
 
@@ -146,6 +151,8 @@ RSS reduced to ~635 MB, and heap allocation more stable over time (around 21 MB 
 * Improvement: Better memory management likely due to CachedNetworkImage and widget caching.
 * Analysis: Garbage collection (GC) is now active (purple triangles), and memory doesn’t grow indefinitely, which suggests successful leak reduction.
 
+---
+
 #### 5. Conclusion
 
 The micro-optimization process improved:
@@ -156,7 +163,11 @@ The micro-optimization process improved:
 
 The approach demonstrates the value of profiling tools and targeted optimization to enhance both performance and ethical inclusivity for users across various devices.
 
+---
+
 ### Swift
+
+---
 
 ## Implemented Features
 
@@ -172,6 +183,8 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | Add comment to a post | 4 |
 | Add AI-Generated description to a post | 4 |
 | Object recognition for trash storage | 4 |
+
+---
 
 ## Business Questions
 
@@ -198,6 +211,8 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | 4 | 2 | How many news-related notifications those a user have?  | This provides understanding about how users are experiencing notifications, if they are used or if they don't read them | Santiago  | 
 | 5 | 3 | What percentage of posts have comments?  | This provides insights on how relevant the feature is for users, which helps prioritize the importance of improving/maintaining the feature | Juan Sebastian | 
 
+---
+
 ## Eventual Connectivity Strategies
 | Id | Functionality | Event description | System response | Possible anti-patterns | Caching + Retrieving strategy | Storage Type | Stored data type |
 | --- | --- | --- | --- | --- | --- | --- | ---|
@@ -205,6 +220,8 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | 2 | Add AI-Generated description to a post | Adding AI-generated description to a post based on its image when there is no connection | 2,3 | 2 | NA | NA |
 | 3 | Object recognition for trash storage | Capturing image of trash storage to recognize when there is no connection | 2,3 | 2 | NA | NA |
 | 4 | View notifications | See cached notifications when there is no signal, if not, show a descriptive message. | 2,3 | 2 | NA | NA |
+
+---
 
 ## Implemented Features - Local Storage, Multithreading, Caching Strategies (Flutter)
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
@@ -214,13 +231,13 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | Object recognition for trash storage |  -- |  -- |  -- |
 
 
-
 ## Implemented Features - Local Storage, Multithreading, Caching Strategies (Swift)
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
 | ---- | ---- | ----- | ----- |
 | Add comment to a post | Files + User Defaults |  Task + Async Execution |  -- |
 | Add AI-Generated description to a post |  -- |  -- |  -- |
 
+---
 
 ## Ethics Video
 
