@@ -228,14 +228,14 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | ---- | ---- | ----- | ----- |
 | View notifications | -- |  -- |  -- |
 | Add AI-Generated description to a post | PathUtils API on Android | Isolates (compute), Future + await + async handler | LRU cache |
-| Object recognition for trash storage |  -- |  async/await |  -- |
+| Object recognition for trash storage |  -- |  -- |  -- |
 
 
 ## Implemented Features - Local Storage, Multithreading, Caching Strategies (Swift)
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
 | ---- | ---- | ----- | ----- |
 | Add comment to a post | Files + User Defaults |  Task + Async Execution |  -- |
-| Add AI-Generated description to a post |  -- |  -- |  -- |
+| Add AI-Generated description to a post |  -- |  async/await |  -- |
 
 ---
 
