@@ -206,7 +206,7 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | No.| Type | Question | Purpose | Assigned Person |
 | ---| --- | --- | --- | --- |
 | 1 | -- | -- | -- |
-| 2 | -- | -- | -- | 
+| 2 | 4 | What is the app's user retention percentage? | This is a way to show potential investors that we have high retention and that our app is interesting to users. | Paulina |
 | 3 | 2 | What is the average time users spend adding a post? | This provides insights about if the posts UX is usable or not, if users are taking too much time uploading a post we can conclude it must be redefined | Camilo |
 | 4 | 2 | How many news-related notifications those a user have?  | This provides understanding about how users are experiencing notifications, if they are used or if they don't read them | Santiago  | 
 | 5 | 3 | What percentage of posts have comments?  | This provides insights on how relevant the feature is for users, which helps prioritize the importance of improving/maintaining the feature | Juan Sebastian | 
@@ -228,7 +228,7 @@ The approach demonstrates the value of profiling tools and targeted optimization
 | ---- | ---- | ----- | ----- |
 | View notifications | -- |  -- |  -- |
 | Add AI-Generated description to a post | PathUtils API on Android | Isolates (compute), Future + await + async handler | LRU cache |
-| Object recognition for trash storage |  -- |  -- |  -- |
+| Object recognition for trash storage |  -- |  async/await |  -- |
 
 
 ## Implemented Features - Local Storage, Multithreading, Caching Strategies (Swift)
