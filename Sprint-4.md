@@ -486,7 +486,7 @@ The micro-optimization process improved:
 ### Sprint 4
 | No.| Type | Question | Purpose | Assigned Person |
 | ---| --- | --- | --- | --- |
-| 1 | -- | -- | -- |
+| 1 | 4 | What percentage of users who installed the app have created at least one album, and what is the average number of albums created by these users? | This provides insights on how engaged users are with a core feature, the segment users based on activity levels and help design campaigns or onboarding flows to encourage post creation | Natalia |
 | 2 | 4 | What is the app's user retention percentage? | This is a way to show potential investors that we have high retention and that our app is interesting to users. | Paulina |
 | 3 | 2 | What is the average time users spend adding a post? | This provides insights about if the posts UX is usable or not, if users are taking too much time uploading a post we can conclude it must be redefined | Camilo |
 | 4 | 2 | How many news-related notifications those a user have?  | This provides understanding about how users are experiencing notifications, if they are used or if they don't read them | Santiago  | 
@@ -509,7 +509,7 @@ The micro-optimization process improved:
 | ---- | ---- | ----- | ----- |
 | View notifications | -- |  -- |  -- |
 | Add AI-Generated description to a post | PathUtils API on Android | Isolates (compute), Future + await + async handler | LRU cache |
-| Object recognition for trash storage |  -- |  -- |  -- |
+| Object recognition for trash storage |  Hive |  -- |  Hive (Network-first → Cache) + Memory Cache (Images) |
 
 
 ## Implemented Features - Local Storage, Multithreading, Caching Strategies (Swift)
