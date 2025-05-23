@@ -507,7 +507,7 @@ The micro-optimization process improved:
 ## Implemented Features - Local Storage, Multithreading, Caching Strategies (Flutter)
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
 | ---- | ---- | ----- | ----- |
-| View notifications | -- |  -- |  -- |
+| View notifications | JSON file (path_provider) for notification persistence | `async/await`, `Future` (for API calls and file I/O)  |  LRU cache (in memory for last 100 notifications) |
 | Add AI-Generated description to a post | PathUtils API on Android | Isolates (compute), Future + await + async handler | LRU cache |
 | Object recognition for trash storage |  Hive |  -- |  Hive (Network-first → Cache) + Memory Cache (Images) |
 
