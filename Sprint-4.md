@@ -26,9 +26,9 @@ While the app provides users a positive eco-friendly experience, it also collect
 
 ## Optimizations
 
-### Flutter
+We found the most important optimization opportunities in home page, so we focused on this micro-optimizations
 
-We found the most important optimization opportunitie in home page, so we focused on this micro-optimizations
+### Flutter
 
 #### 1. Pre-Optimization Profiling
 
@@ -119,7 +119,8 @@ const Text("Popular Posts");
 
 ##### CPU Profile (home)
 
-![image](https://github.com/user-attachments/assets/78892e31-0c51-4253-bb94-d63c47d457df)
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/78892e31-0c51-4253-bb94-d63c47d457df" />
+
 
 Noticeably reduced stack depth and frequency of method calls.
 * Improvement: Fewer rebuilds and optimized render passes due to widget decomposition and const constructors.
@@ -129,7 +130,7 @@ Noticeably reduced stack depth and frequency of method calls.
 
 **Part-1**
 
-![image](https://github.com/user-attachments/assets/c6a8c7c7-7adf-44f9-a9f1-3b200bb3bdf6)
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/c6a8c7c7-7adf-44f9-a9f1-3b200bb3bdf6" />
 
 Fewer (only one or two) red bars, stable and consistent frame timing around 55–60 FPS average.
 * Improvement: Smoother UI interactions and better scroll performance.
@@ -137,7 +138,8 @@ Fewer (only one or two) red bars, stable and consistent frame timing around 55�
 
 **Part-2**
 
-![image](https://github.com/user-attachments/assets/a5af44c3-6ca3-4893-bf99-d4eb52698caf)
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/a5af44c3-6ca3-4893-bf99-d4eb52698caf" />
+
 
 Even, repetitive GPU raster patterns indicating predictable rendering cycles and better surface commit consistency.
 * Improvement: Strong evidence of reduced layout shifts and render instability.
@@ -145,7 +147,8 @@ Even, repetitive GPU raster patterns indicating predictable rendering cycles and
 
 ##### Memory (home)
 
-![image](https://github.com/user-attachments/assets/5200293b-6568-4992-b778-24bc370baf70)
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/5200293b-6568-4992-b778-24bc370baf70" />
+
 
 RSS reduced to ~635 MB, and heap allocation more stable over time (around 21 MB allocated, 19 MB Dart usage).
 * Improvement: Better memory management likely due to CachedNetworkImage and widget caching.
@@ -166,6 +169,284 @@ The approach demonstrates the value of profiling tools and targeted optimization
 ---
 
 ### Swift
+
+#### 1. Pre-Optimization Profiling
+
+##### Tool: Xcode Profiling
+
+##### Time Profiler (home)
+
+<img width="800" alt="Screenshot 2025-05-22 at 4 44 49 PM" src="https://github.com/user-attachments/assets/2a15c88d-495d-4553-993f-4dbfdf8e171e" />
+
+##### Allocations (home)
+
+<img width="800" alt="Screenshot 2025-05-22 at 4 52 16 PM" src="https://github.com/user-attachments/assets/e5138db9-00f2-4bc4-b685-e7d675ffb2ea" />
+
+##### Leaks (home)
+
+<img width="800" alt="Screenshot 2025-05-22 at 7 12 51 PM" src="https://github.com/user-attachments/assets/1637065d-349b-413a-9cf9-4ca1f1cf62e6" />
+
+##### Key Observations
+
+| Issue               | Observation                                                                 |
+|---------------------|------------------------------------------------------------------------------|
+| **Main Thread Mini Spikes**      | The main thread CPU Usage graphic shows many mini spikes, along with loop-related tasks being the heaviest .    |
+| **Memory Allocation**   | Moments in which data is pulled from the database and organized in the app show high growth and #persistent values.|
+| **Memory Leaks**| When the Home feed is being fetched and organized, there are 48 memory leaks.     |
+
+#### 2. Optimization Strategy
+When reviewing our code, we found that there were plenty moments in which we used for-each loops instead of indexed ones. This affects background performance and short-term memory allocation, because it instantiates an iterator. In contrast, indexed loops use memory indexing directly. 
+
+There are 2 instances in which this is relevant:
+1. Fetching pending comments, both in the ViewModel and the CacheManager.
+2. Fetching NearMe points. This is important because point fetching is a process that happens asynchronously when the user enters the homepage. Therefore, it may have an impact on performance and memory allocation. 
+
+
+#### 3. Implementation
+
+##### A. Improved *manageCommentQueue* in view model:
+
+```swift
+// Before
+func manageCommentQueue() async {
+        //Check if there are any pending comments
+        let pendingComments = CommentCacheManager.shared.getPendingComments()
+        
+        //If there are any pending comments, upload them to the DB
+        if pendingComments.isEmpty {
+            print("No pending comments to upload")
+            return
+        }
+        else {
+            print("Adding pending comments")
+            for (commentId, cachedComment) in pendingComments {
+                print("Adding comment \(commentId)")
+                addCommentToDB(postId: cachedComment.postId, updatedComments: cachedComment.updatedComments)
+                CommentCacheManager.shared.removeComment(withId: commentId)
+            }
+        }
+    }
+
+// After
+func manageCommentQueue() async {
+        // Check if there are any pending comments
+        let pendingComments = CommentCacheManager.shared.getPendingComments()
+
+        if pendingComments.isEmpty {
+            print("No pending comments to upload")
+            return
+        }
+
+        print("Adding pending comments")
+
+        // Retreive keys and values before iterating
+        let keys = pendingComments.keys
+        let values = pendingComments.values
+
+        // Convert K,Vs into arrays
+        let commentIds = Array(keys)
+        let cachedComments = Array(values)
+
+        // Use indexed loops instead of for each loops
+        for i in 0..<commentIds.count {
+            let commentId = commentIds[i]
+            let cachedComment = cachedComments[i]
+            
+            print("Adding comment \(commentId)")
+            addCommentToDB(postId: cachedComment.postId, updatedComments: cachedComment.updatedComments)
+            CommentCacheManager.shared.removeComment(withId: commentId)
+        }
+    }
+```
+
+##### B. Improved *getPendingComments* in Comment cache manager:
+
+```swift
+// Before
+func getPendingComments() -> [String: CachedComment] {
+        var pendingComments = [String: CachedComment]()
+        
+        guard let pendingCommentIds = getPendingCommentIds() else {
+            return pendingComments
+        }
+        
+        for commentId in pendingCommentIds {
+            let commentURL = cacheDirectory.appendingPathComponent(commentId)
+            
+            do {
+                let data = try Data(contentsOf: commentURL)
+                let cachedComment = try JSONDecoder().decode(CachedComment.self, from: data)
+                pendingComments[commentId] = cachedComment
+            } catch {
+                print("Error retrieving cached comment \(commentId): \(error.localizedDescription)")
+            }
+        }
+        
+        return pendingComments
+    }
+
+// After
+func getPendingComments() -> [String: CachedComment] {
+        guard let pendingCommentIds = getPendingCommentIds() else {
+            return [:]
+        }
+
+        let count = pendingCommentIds.count
+        var pendingComments = Dictionary<String, CachedComment>()
+        pendingComments.reserveCapacity(count)
+
+        for i in 0..<count {
+            let commentId = pendingCommentIds[i]
+            let commentURL = cacheDirectory.appendingPathComponent(commentId)
+            
+            do {
+                let data = try Data(contentsOf: commentURL)
+                let cachedComment = try JSONDecoder().decode(CachedComment.self, from: data)
+                pendingComments[commentId] = cachedComment
+            } catch {
+                print("Error retrieving cached comment \(commentId): \(error.localizedDescription)")
+            }
+        }
+
+        return pendingComments
+    }
+
+```
+
+##### C. Improved *getPendingComments* in Comment cache manager:
+
+```swift
+// Before
+func fetchLocations() async {
+        
+        print("STARTED FETCHING LOCATIONS")
+        let db = Firestore.firestore()
+        
+        do {
+            let snapshot = try await db.collection("locations").getDocuments()
+            if snapshot.isEmpty {
+                print("No locations found")
+                return
+            }
+            
+            // Clear the previous annotations
+            self.mapView.removeAnnotations(self.mapView.annotations)
+            
+            for document in snapshot.documents {
+                let data = document.data()
+                
+                if let name = data["name"] as? String,
+                   let geoPoint = data["location"] as? GeoPoint {
+                    
+                    let latitude = geoPoint.latitude
+                    let longitude = geoPoint.longitude
+                    
+                    let annotation = MKPointAnnotation()
+                    annotation.coordinate = CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
+                    annotation.title = name
+                    annotation.subtitle = "Recycle Point"
+                    
+                    // Add annotation to mapView
+                    DispatchQueue.main.async {
+                        self.mapView.addAnnotation(annotation)
+                        self.locations.append(annotation)
+                        print("FETCHED \(annotation)")
+                    }
+                }
+            }
+            
+            // Set locations loaded flag to true
+            DispatchQueue.main.async {
+                self.locationsLoaded = true
+                print("FINISHED FETCHING LOCATIONS")
+            }
+        } catch {
+            print("Error fetching locations: \(error)")
+        }
+    }
+
+
+// After
+func fetchLocations() async {
+        print("STARTED FETCHING LOCATIONS")
+        let db = Firestore.firestore()
+        
+        do {
+            let snapshot = try await db.collection("locations").getDocuments()
+            if snapshot.isEmpty {
+                print("No locations found")
+                return
+            }
+            
+            // Prepare new annotations
+            var newAnnotations: [MKPointAnnotation] = []
+
+            let docs = snapshot.documents
+            let count = docs.count
+
+            for i in 0..<count {
+                let data = docs[i].data()
+                
+                if let name = data["name"] as? String,
+                   let geoPoint = data["location"] as? GeoPoint {
+                    
+                    let annotation = MKPointAnnotation()
+                    annotation.coordinate = CLLocationCoordinate2D(
+                        latitude: geoPoint.latitude,
+                        longitude: geoPoint.longitude
+                    )
+                    annotation.title = name
+                    annotation.subtitle = "Recycle Point"
+                    
+                    newAnnotations.append(annotation)
+                    print("FETCHED \(annotation)")
+                }
+            }
+
+            // Apply updates in one main-thread block
+            DispatchQueue.main.async {
+                self.mapView.removeAnnotations(self.mapView.annotations)
+                self.mapView.addAnnotations(newAnnotations)
+                self.locations = newAnnotations
+                self.locationsLoaded = true
+                print("FINISHED FETCHING LOCATIONS")
+            }
+            
+        } catch {
+            print("Error fetching locations: \(error)")
+        }
+    }
+```
+
+#### 4. Post-Optimization Profiling Results
+
+##### Time Profiler (home)
+
+<img width="800" alt="Screenshot 2025-05-22 at 7 10 42 PM" src="https://github.com/user-attachments/assets/63f5298b-1ef4-4728-b268-1f4cfeafb689" />
+
+As visible in the image, there are no mini-spikes in the Main Thread CPU Usage. Additionally, the loop-related tasks are no longer in the Heaviest-Task list. 
+
+##### Allocation (home)
+
+<img width="800" alt="Screenshot 2025-05-22 at 7 16 17 PM" src="https://github.com/user-attachments/assets/05159df5-eaa1-4183-92d7-7c0ae7205fdd" />
+
+The main takeaway from this result is how Generation B (the one related to the homepage) has reduced in half its Growth and #Persistent values, which indicates a more efficient memory allocation
+
+##### Leaks (home)
+
+<img width="800" alt="Screenshot 2025-05-22 at 7 29 50 PM" src="https://github.com/user-attachments/assets/203b1ff9-6837-4e6f-9626-5964227eee9e" />
+
+As seen in the image, there has is a significant decrease in memory leaks. This is visible in the nodes in the graphic, as well as the number of leaks in the panel below. 
+
+
+#### 5. Conclusion
+
+The micro-optimization process improved:
+
+* CPU Usage and spikes
+* Memory allocation
+* Memory leaks
+
 
 ---
 
