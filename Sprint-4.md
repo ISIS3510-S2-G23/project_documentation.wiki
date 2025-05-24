@@ -516,7 +516,7 @@ The micro-optimization process improved:
 | Feature | Local Storage Strategies | Multithreading Strategies | Caching Strategies |
 | ---- | ---- | ----- | ----- |
 | Add comment to a post | Files + User Defaults |  Task + Async Execution |  -- |
-| Add AI-Generated description to a post |  -- |  async/await |  -- |
+| Add AI-Generated description to a post |  -- |  async/await |  NSCache |
 
 ---
 
